@@ -7,7 +7,7 @@ permalink: /documents/safety
 {% include document_header.html %} 
 
 <div class="row my-2">
-    <div class="col-6">
+    <div class="col-8">
         <p>Rope can put pressure on nerves and blood vessels. Talk together before you begin, agree on a clear stop signal, and keep checking in during the tie. Numbness, tingling, unusual weakness, or sharp pain can be signs that a nerve is under pressure. Release the rope promptly if these occur, and seek medical help if symptoms persist or feel severe.</p>
 
         <h4>We are all diffrent</h4>
@@ -16,4 +16,7 @@ permalink: /documents/safety
         <h4>Tips</h4>
         <p>Learn from a knowledgeable instructor, practise new ties close to the ground, and keep safety shears within reach. Consent and communication should continue throughout the scene.</p>
     </div>
+    <div class="col-4">
+        {% include document_sidebar.html %}
+    </div>    
 </div>

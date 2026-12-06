@@ -7,7 +7,7 @@ permalink: /documents/aftercare
 {% include document_header.html %} 
 
 <div class="row my-2">
-    <div class="col-6">
+    <div class="col-8">
         <p>One thing I have learned, unfortunately the hard way, is that you should never assume that what works for one person will work for another.</p>
 
         <p>I once treated someone I was tying as I would treat my regular rope partner. I assumed they would need, or appreciate, the same kind of aftercare. I was very wrong. They had completely different needs, and what normally worked wonderfully for my regular partner simply wasn't right for this person. The situation went badly, and it taught me a lesson I haven't forgotten.</p>
@@ -22,4 +22,8 @@ permalink: /documents/aftercare
 
         <p>Ultimately, I believe that being a good rope partner isn't just about knowing how to tie someone. It is also about knowing how to listen, recognise individual needs and take responsibility for the experience we create together.</p>
     </div>
+    <div class="col-4">
+        {% include document_sidebar.html %}
+    </div>
+</div>    
 </div>
