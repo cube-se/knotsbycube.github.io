@@ -2,8 +2,6 @@
 layout: default
 title: Welcome to Ropes By Cube
 ---
-<!-- This will be th header-->
-
 <div class="row my-2">
     <div class="col-6">
         <h5 class="border-bottom py-2">Welcome to my world of ropes</h5>
@@ -32,7 +30,9 @@ title: Welcome to Ropes By Cube
     </div>
     <div class="col-6">
         <h5 class="border-bottom py-2">Resources</h5>
-        <p></p>
+        <p>Under the topics <strong>Shopping</strong> and <strong>Learning</strong>, I've collected a number of resources that I've found useful along my journey. Some have helped me discover new things, while others have been valuable tools for learning and exploring.</p>
+
+        <p>I hope you'll find them just as useful!</p>
         <img src="/assets/img/0xppw.png" class="img-fluid rounded border border-white">
     </div>
 </div>
