@@ -11,7 +11,7 @@
       <li><a class="dropdown-item" href="/documents/contact_me">Contact me</a></li>
         <li><hr class="dropdown-divider"></li>
       <li><a class="dropdown-item" href="/about_us">About us</a></li>
-        <li><hr class="dropdown-divider"></li>
+      <li><hr class="dropdown-divider"></li>
       <li><a class="dropdown-item" href="/privacy_and_coockies_policy">Privacy & coockies policy</a></li>
         </ul>
       </li>
@@ -20,17 +20,16 @@
           Journal
         </a>
         <ul class="dropdown-menu">
-          <li><a class="dropdown-item" href="">Reports</a></li>
-          <li><a class="dropdown-item" href="/events_directory">Events directory</a></li>
+          <a class="nav-link disabled" aria-disabled="true">Latest posts</a>
+          {% for post in site.posts limit:10 %}
+            <li>
+              <a class="dropdown-item" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            </li>
+          {% endfor %}
           <li><hr class="dropdown-divider"></li>
-          <li><a class="dropdown-item" href="">Reports</a></li>
-          <li><a class="dropdown-item" href="/events_directory">Events directory</a></li>
-          <li><hr class="dropdown-divider"></li>
-          <li><a class="dropdown-item" href="">Reports</a></li>
-          <li><a class="dropdown-item" href="/events_directory">Events directory</a></li>          
+           <li><a class="dropdown-item" href="/journals/all">List all journals</a></li>
         </ul>
       </li>
-
       <li class="nav-item"><a href="#" class="nav-link link-body-emphasis px-3">Exposé</a></li>
       <li class="nav-item link-body-emphasis dropdown">
         <a class="nav-link link-body-emphasis text-decoration-none" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">

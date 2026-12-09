@@ -1,0 +1,13 @@
+{% assign posts = site.posts | where_exp: "post", "post.published != false" %}
+
+{% for post in posts limit:15 %}
+  <article>
+    <h6>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </h6>
+    <time datetime="{{ post.date | date_to_xmlschema }}">
+      {{ post.date | date: "%Y-%m-%d" }}
+    </time>
+    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+  </article>
+{% endfor %}

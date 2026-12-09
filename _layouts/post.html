@@ -13,7 +13,14 @@
     <main>
       <section class="container my-2">
         <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
-          {{ content }}
+          <div class="row my-2">
+              <div class="col-8">
+                {{ content }}
+              </div>
+              <div class="col-4">
+                {% include journal_sidebar.html %}
+              </div>    
+          </div>
         </div>
         {% include footer.html %}
       </section>

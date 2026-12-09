@@ -1,0 +1,22 @@
+<h6 class="text-uppercase border-bottom pb-3">Tags</h6>
+<ul class="list-unstyled">
+  {% for tag in site.tags %}
+    <li>
+      <a class="text-decoration-none" href="/archives/tag/{{tag[0] | downcase }}">
+        {{ tag[0] | downcase }} ({{ tag[1].size }})
+      </a>
+    </li>
+  {% endfor %}
+</ul>
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Categories</h6>
+<ul class="list-unstyled">
+  {% for category in site.categories %}
+    <li>
+      <a class="text-decoration-none" href="/archives/category/{{category[0] | | downcase }}">
+        {{ category[0] | downcase }}
+        ({{ category[1].size }})
+      </a>
+    </li>
+  {% endfor %}
+</ul>

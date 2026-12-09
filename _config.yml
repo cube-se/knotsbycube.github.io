@@ -1,0 +1,34 @@
+plugins:
+  - jekyll-feed
+  - jekyll-archives
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+gems:
+  - jekyll-tagging-related_posts
+
+# -----------------------------------------------------------------------------
+# Jekyll Archives
+# -----------------------------------------------------------------------------
+jekyll-archives:
+  enabled:
+    - tags
+    - categories
+
+  layouts:
+    category: archive
+    tag: archive
+
+  permalinks:
+    tag: '/archives/tag/:name/'
+    category: '/archives/category/:name/'
+    slug_mode: latin
+
+include:
+  - _pages
+
+exclude:
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock

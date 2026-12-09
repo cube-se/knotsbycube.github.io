@@ -27,12 +27,13 @@ title: Welcome to Ropes By Cube
         <p>I'm particularly fascinated by the relationship between physical restriction and psychological experience, and how something as simple as rope can create feelings of vulnerability, exposure, trust, control, and presence.</p>
 
         <p>This is an exploration of rope as an experience in itself, beyond its sexual connotations.</p>
-    </div>
-    <div class="col-6">
+
         <h5 class="border-bottom py-2">Resources</h5>
         <p>Under the topics <strong>Shopping</strong> and <strong>Learning</strong>, I've collected a number of resources that I've found useful along my journey. Some have helped me discover new things, while others have been valuable tools for learning and exploring.</p>
-
         <p>I hope you'll find them just as useful!</p>
-        <img src="/assets/img/0xppw.png" class="img-fluid rounded border border-white">
+    </div>
+    <div class="col-6">
+        <h5 class="border-bottom py-2">Journal: Latest posts</h5>
+        {% include helper_latest_posts.html %}
     </div>
 </div>

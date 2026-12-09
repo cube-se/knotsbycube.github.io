@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About cube and the interest in ropes
+short-title: About
 subtitle: Let me introduce myself
 permalink: /documents/about/
 ---
