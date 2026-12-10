@@ -19,7 +19,7 @@ layout: default
 
 
         <ul class="nav flex-column">
-        {% assign posts = page.posts" %}
+        {% assign posts = page.posts %}
         {% assign posts_by_year = page.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
         
         {% for year in posts_by_year %}
