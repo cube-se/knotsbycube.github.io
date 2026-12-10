@@ -4,12 +4,13 @@
 <h6 class="text-uppercase border-bottom pb-3">Documents</h6>
 <ul class="list-unstyled">
   {% for page in sorted_pages %}
-    {% unless excluded_pages contains page.permalink %}
-      {% if page.title %}
-        <li class="mb-2">
-          <a class="nav-link link-body-emphasis text-decoration-none" href="{{ page.url | relative_url }}">{{ page.short-title | capitalize }}</a>
-        </li>
-      {% endif %}
-    {% endunless %}
+  {% unless excluded_pages contains page.permalink %}
+  {% if page.title %}
+  <li class="mb-2">
+    <a class="nav-link link-body-emphasis text-decoration-none" href="{{ page.url | relative_url }}">{{ page.short-title
+      | capitalize }}</a>
+  </li>
+  {% endif %}
+  {% endunless %}
   {% endfor %}
 </ul>

@@ -2,20 +2,20 @@
 layout: post
 title: Beyond the Knots – The Value of Reflection
 categories:
-   - reflections
-   - shibari
-   - peer-rope
-   - rope-jam
-   - technique 
-   - safety 
-   - aftercare
+  - reflections
+  - shibari
+  - peer-rope
+  - rope-jam
+  - technique
+  - safety
+  - aftercare
 tags:
   - shibari
   - rigging
   - rope
   - reflection
-latest_posts: 
-   enabled: true
-   limit: 10
+latest_posts:
+  enabled: true
+  limit: 10
 ---
 You’ll find this post in your `_posts` directory
