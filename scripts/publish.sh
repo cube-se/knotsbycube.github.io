@@ -23,7 +23,7 @@ git fetch --prune "$REMOTE"
 git show-ref --verify --quiet "refs/remotes/$REMOTE/$SITE_BRANCH" || die "Remote branch '$REMOTE/$SITE_BRANCH' does not exist. Create it before publishing."
 
 source_sha="$(git rev-parse --short "$SOURCE_BRANCH")"
-tmp_dir="$(mktemp -d "${TMPDIR:-/tmp}/ropesbycube-publish.XXXXXX")"
+tmp_dir="$(mktemp -d "${TMPDIR:-/tmp}/knotsbycube-publish.XXXXXX")"
 worktree_dir="$tmp_dir/worktree"
 worktree_added=false
 
