@@ -1,3 +1,6 @@
+description: >-
+  Knots By Cube is a personal journal about Shibari and rope, sharing reflections on learning, safety, connection, and the experiences that shape one person's journey.
+
 plugins:
   - jekyll-feed
   - jekyll-archives
