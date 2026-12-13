@@ -1,6 +1,6 @@
 ---
 layout: cover
-title: Welcome to Ropes By Cube
+title: Welcome to Knots By Cube
 lead: >-
   A personal account of my journey into rope, shaped by what I learn, experience, and reflect on along the way. These pages share my thoughts on Shibari, connection, and the meaning rope can hold for me.
 permalink: /
