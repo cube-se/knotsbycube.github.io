@@ -1,60 +1,59 @@
-# Get the latest commit SHA in SOURCE branch
-last_SHA=$(git log --pretty=format:'%h' -n 1)
-# The name of the temporary folder will be the last commit SHA, to prevent possible conflicts
-# with other folder names.
-tmp_dir="temp_$last_SHA"
+#!/usr/bin/env bash
+set -Eeuo pipefail
 
-SITE="gh-pages"
-SOURCE="main"
-ENVIROMENT="production"
+REMOTE="${REMOTE:-origin}"
+SOURCE_BRANCH="${SOURCE_BRANCH:-main}"
+SITE_BRANCH="${SITE_BRANCH:-gh-pages}"
+DEPLOY_ENV="${JEKYLL_ENV:-production}"
 
-# Build the Jekyll site directly to a temporary folder
-JEKYLL_ENV=$ENVIROMENT jekyll build -d ~/$tmp_dir > /dev/null 2>&1
-if [ $? = 0 ]; then
-  echo " - Jekyll build successful with env set to '$ENVIROMENT'."
-else
-  echo " - There was errors building the site."
+repo_root="$(git rev-parse --show-toplevel)"
+cd "$repo_root"
+
+die() {
+  printf 'Error: %s\n' "$*" >&2
   exit 1
+}
+
+current_branch="$(git branch --show-current)"
+[[ "$current_branch" == "$SOURCE_BRANCH" ]] || die "Run this script from the '$SOURCE_BRANCH' branch (currently on '$current_branch')."
+[[ -z "$(git status --porcelain)" ]] || die "Working tree must be clean before publishing."
+git remote get-url "$REMOTE" >/dev/null 2>&1 || die "Git remote '$REMOTE' was not found."
+
+git fetch --prune "$REMOTE"
+git show-ref --verify --quiet "refs/remotes/$REMOTE/$SITE_BRANCH" || die "Remote branch '$REMOTE/$SITE_BRANCH' does not exist. Create it before publishing."
+
+source_sha="$(git rev-parse --short "$SOURCE_BRANCH")"
+tmp_dir="$(mktemp -d "${TMPDIR:-/tmp}/ropesbycube-publish.XXXXXX")"
+worktree_dir="$tmp_dir/worktree"
+worktree_added=false
+
+cleanup() {
+  if [[ "$worktree_added" == true ]]; then
+    git worktree remove --force "$worktree_dir" >/dev/null 2>&1 || true
+  fi
+  rm -rf -- "$tmp_dir"
+}
+trap cleanup EXIT
+
+site_dir="$tmp_dir/site"
+JEKYLL_ENV="$DEPLOY_ENV" jekyll build --destination "$site_dir"
+printf 'Jekyll build succeeded with JEKYLL_ENV=%s.\n' "$DEPLOY_ENV"
+
+git worktree add --detach "$worktree_dir" "$REMOTE/$SITE_BRANCH"
+worktree_added=true
+
+# Replace the generated site's tracked, untracked, and ignored files in the
+# isolated worktree while leaving its .git metadata in place.
+git -C "$worktree_dir" rm -r --quiet --ignore-unmatch .
+git -C "$worktree_dir" clean -fdx --quiet
+cp -a "$site_dir/." "$worktree_dir/"
+
+git -C "$worktree_dir" add --all
+if git -C "$worktree_dir" diff --cached --quiet; then
+  printf 'The generated site is unchanged; nothing to publish.\n'
+  exit 0
 fi
 
-# Switch to the SITE branch
-git checkout $SITE > /dev/null 2>&1
-
-# Do the update just to set head to same as on remote
-git fetch > /dev/null > /dev/null 2>&1
-git reset --hard HEAD > /dev/null 2>&1
-git merge '@{u}' > /dev/null 2>&1
-
-# Remove the current contents of the SITE branch and
-# replace them with the contents of the temp folder
-current_dir=${PWD}
-rm -r $current_dir/*
-git rm -r --cached * > /dev/null 2>&1
-cp -r ~/$tmp_dir/* $current_dir
-
-# Commit the changes to the SITE branch
-message=" - Commit the changes to $SITE on the branch $SOURCE ($last_SHA)"
-git add --all .
-git commit -m "$message" > /dev/null 2>&1
-
-# Delete the temporary folder
-rm -r ~/$tmp_dir
-
-# Push latest SITE to server
-git push -u origin $SITE > /dev/null 2>&1
-if [ $? = 0 ]; then
-  echo " - Push $SITE successful"
-else
-  echo " - Push $SITE failed"
-fi
-
-# Switch back to SOURCE branch
-git checkout $SOURCE > /dev/null 2>&1
-
-# Push the SOURCE to the server
-git push -u origin $SOURCE > /dev/null 2>&1
-if [ $? = 0 ]; then
-  echo " - Push $SOURCE was successful"
-else
-  echo " - Push $SOURCE did failed"
-fi
+git -C "$worktree_dir" commit -m "Publish $SOURCE_BRANCH ($source_sha)"
+git -C "$worktree_dir" push "$REMOTE" "HEAD:refs/heads/$SITE_BRANCH"
+printf 'Published %s to %s/%s.\n' "$source_sha" "$REMOTE" "$SITE_BRANCH"
