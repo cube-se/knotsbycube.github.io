@@ -1,0 +1,6 @@
+{% unless page_content == nil %}
+{% capture markdown_content %}
+{% include content/{{ page_content }} %}
+{% endcapture %}
+{{ markdown_content | markdownify }}
+{% endunless %}

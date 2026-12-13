@@ -2,10 +2,14 @@
 layout: default
 title: Events directory
 permalink: /events/directory
-subtitle: Building trust through conversation
+subtitle: Discover upcoming events and gatherings.
+lead: Discover the world of Shibari through events, workshops, gatherings and community meetups. Whether you're just starting your journey or have years of experience with rope, there's always something new to explore, learn and experience. 
+category: Events
 ---
 <div class="row my-2">
   <div class="col-8">
+    {% include helper_breadcrumbs.html %}
+
     {% assign events = site.data.events | sort: "date" | reverse%}
     {% assign today = site.time | date: "%Y-%m-%d" %}
 
@@ -26,7 +30,6 @@ subtitle: Building trust through conversation
     {% endfor %}
   </div>
   <div class="col-4">
-    <h6 class="text-uppercase border-bottom pb-3">Events</h6>
   </div>
 </div>
     

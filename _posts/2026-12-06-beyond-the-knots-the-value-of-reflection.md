@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Beyond the Knots – The Value of Reflection
+title: 'Beyond the Knots – The Value of Reflection'
 categories:
   - reflections
   - shibari

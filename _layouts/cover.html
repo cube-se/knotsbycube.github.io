@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+{% include head.html %}
+<!-- Body -->
+
+<body class="">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <main>
+    <section class="container my-2">
+      <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
+        {% include pages_variables.html %}
+        <div class="row my-2">
+          <div class="col-12">
+            <article>
+              <header>
+                {% include helper_breadcrumbs.html %}
+              </header>
+              <section id="content" class="row my-4">
+                <div class="col-12">
+                  <h1 class="display-4 fw-bolder">{{ page.title }}</h1>
+                  <p class="lead my-3">{{ page.lead }}</p>
+                </div>
+                <div class="col-8">
+                  {{ content }}
+                </div>
+                <div class="col-4">
+                  {% if page.permalink == "/events/" %}
+                  <h6 class="text-uppercase border-bottom pb-3">Events</h6>
+                  <ul class="list-unstyled">
+
+                  </ul>
+                  {% endif %}
+                  {% if page.permalink == "/writings/" %}
+                  <h6 class="text-uppercase border-bottom pb-3">Writings</h6>
+                  <ul class="list-unstyled">
+
+                  </ul>
+                  {% endif %}
+                  {% if page.permalink == "/learning/" %}
+                  <h6 class="text-uppercase border-bottom pb-3">Learning</h6>
+                  <ul class="list-unstyled">
+
+                  </ul>
+                  {% endif %}
+                  <h6 class="text-uppercase border-bottom pb-3">Relative pages</h6>
+                  <ul class="list-unstyled">
+                    {% assign category_pages = site.pages | where: "category", page_category %}
+                    {% for page in category_pages %}
+                    <li><a class="text-decoration-none" href="{{ page.url | relative_url }}">{{ page.title | capitalize
+                        }}</a></li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              </section>
+              <footer>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+      {% include footer.html %}
+    </section>
+  </main>
+
+</html>
+
+{% include script.html %}

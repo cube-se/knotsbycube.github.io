@@ -5,20 +5,7 @@
       <li class="nav-item link-body-emphasis dropdown">
         <a class="nav-link link-body-emphasis text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
           aria-expanded="false">
-          Information
-        </a>
-        <ul class="dropdown-menu">
-          <li><a class="dropdown-item" href="/documents/about">About me</a></li>
-          <li>
-            <hr class="dropdown-divider">
-          </li>
-          <li><a class="dropdown-item" href="/documents/privacy">Privacy & coockies policy</a></li>
-        </ul>
-      </li>
-      <li class="nav-item link-body-emphasis dropdown">
-        <a class="nav-link link-body-emphasis text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
-          aria-expanded="false">
-          Journal
+          Writings
         </a>
         <ul class="dropdown-menu">
           <a class="nav-link disabled" aria-disabled="true">Latest posts</a>
@@ -33,7 +20,7 @@
           <li><a class="dropdown-item" href="/journals/all">List all journals</a></li>
         </ul>
       </li>
-      <li class="nav-item"><a href="#" class="nav-link link-body-emphasis px-3">Exposé</a></li>
+      <li class="nav-item"><a href="/visual/archive" class="nav-link link-body-emphasis px-3">Exposé</a></li>
       <li class="nav-item link-body-emphasis dropdown">
         <a class="nav-link link-body-emphasis text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
           aria-expanded="false">
@@ -45,7 +32,10 @@
           <li>
             <hr class="dropdown-divider">
           </li>
-          <li><a class="dropdown-item" href="/events/reports/rope-meetup-2023">Rope Meetup 2023</a></li>
+          {% assign events_pages = site.pages | where: "category", "Events" %}
+          {% for page in events_pages %}
+          <li><a class="dropdown-item" href="{{ page.url | relative_url }}">{{ page.title }}</a></li>
+          {% endfor %}
         </ul>
       </li>
       <li class="nav-item link-body-emphasis dropdown">
@@ -59,8 +49,10 @@
           <li>
             <hr class="dropdown-divider">
           </li>
-          <li><a class="dropdown-item" href="/shopping/products/ropes">My thoughts on Ropes</a></li>
-          <li><a class="dropdown-item" href="/shopping/products/essentials">Shibari Essentials</a></li>
+          {% assign shopping_pages = site.pages | where: "category", "shopping" %}
+          {% for page in shopping_pages %}
+          <li><a class="dropdown-item" href="{{ page.url | relative_url }}">{{ page.title }}</a></li>
+          {% endfor %}
         </ul>
       </li>
       <li class="nav-item link-body-emphasis dropdown">
@@ -70,7 +62,14 @@
         </a>
         <ul class="dropdown-menu">
           <li><a class="dropdown-item" href="/learning/directory">Learning directory</a></li>
-          <li class="nav-item"><a href="/learning/reviews" class="nav-link link-body-emphasis px-3">Reviews</a></li>
+          <li><a class="dropdown-item" href="/learning/books">Learning from Books</a></li>
+          <li>
+            <hr class="dropdown-divider">
+          </li>
+          {% assign learning_pages = site.pages | where: "category", "learning" %}
+          {% for page in learning_pages %}
+          <li><a class="dropdown-item" href="{{ page.url | relative_url }}">{{ page.title }}</a></li>
+          {% endfor %}
         </ul>
       </li>
     </ul>

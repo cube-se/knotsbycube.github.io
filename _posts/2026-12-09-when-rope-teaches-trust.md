@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Beyond the Knots - When Rope Teaches Trust
-categories:
+title: 'Beyond the Knots: When Rope Teaches Trust'
+categories':
 tags:
 latest_posts:
   enabled: true

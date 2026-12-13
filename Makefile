@@ -1,6 +1,6 @@
 .PHONY: run
 run:
-	jekyll serve --drafts
+	jekyll serve --drafts --livereload --host
 
 clean:
 	jekyll clean
