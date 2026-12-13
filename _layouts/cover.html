@@ -42,9 +42,7 @@
                   {% endif %}
                   {% if page.permalink == "/writings/" %}
                   <h6 class="text-uppercase border-bottom pb-3">Writings</h6>
-                  <ul class="list-unstyled">
-
-                  </ul>
+                  {% include helper_latest_posts.html %}
                   {% endif %}
                   {% if page.permalink == "/learning/" %}
                   <h6 class="text-uppercase border-bottom pb-3">Learning</h6>

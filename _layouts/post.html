@@ -1,35 +1,49 @@
 <!DOCTYPE html>
 <html lang="en" data-bs-theme="dark">
-  {% include head.html %} 
-  <!-- Body -->
-  <body class="">
-    <!-- Header -->
-    {% include header.html %}
-    <!-- Navbar -->
-    {% include navbar.html %}
-    <!-- Offcanvas -->
-    {% include offcanvas.html %}
-    <!-- Content -->
-    <main>
-      <section class="container my-2">
-        <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
-          <div class="row my-2">
-              <div class="col-8">
-                <h3 class="fst-italic fw-bold">Journal Entry</h3>
-                <hr class="my-2">
-                <h1 class="display-4 fw-bold">{{ page.title }}</h1>
-                Published on {{ page.date | date: "%B %d, %Y" }}
-                <hr class="my-2">
+{% include head.html %}
+<!-- Body -->
+
+<body class="">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <main>
+    <section class="container my-2">
+      <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
+        <div class="row my-2">
+          <div class="col-8">
+            <article>
+              <header class="mb-4">
+                <nav aria-label="breadcrumb">
+                  <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="/">Home</a></li>
+                    <li class="breadcrumb-item"><a href="/writings/">Writings</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
+                  </ol>
+                </nav>
+                <h3 class="mb-0">{{ page.title }}</h3>
+                <small>Published on {{ page.date | date: "%B %d, %Y" }}</small>
+              </header>
+              <section id="content">
                 {{ content }}
-              </div>
-              <div class="col-4">
-                {% include journal_sidebar.html %}
-              </div>    
+              </section>
+              <footer>
+              </footer>
+            </article>
+          </div>
+          <div class="col-4">
+            {% include journal_sidebar.html %}
           </div>
         </div>
-        {% include footer.html %}
-      </section>
-    </main>
+      </div>
+      {% include footer.html %}
+    </section>
+  </main>
+
 </html>
 
 {% include script.html %}

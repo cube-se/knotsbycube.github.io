@@ -1,19 +1,14 @@
 {% assign posts = site.posts | where_exp: "post", "post.published != false" %}
 
 {% for post in posts limit: 20 %}
-  <article class="mb-3">
-    <time datetime="{{ post.date | date_to_xmlschema }}">
-      <small>{{ post.date | date: "%Y-%m-%d" }}</small>
-    </time>
-    <h6>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h6>
-    <div>
-      {{ post.excerpt | strip_html | truncate: 150 }}<br>
-    <i class="bi bi-tags"></i> 
-    {% for tag in post.tags %}
-      <span class="badge rounded-pill text-bg-dark text-uppercase">{{ tag }}</span>
-    {% endfor %}
-    </div>
-  </article>
+<article class="mb-3">
+  <time datetime="{{ post.date | date_to_xmlschema }}">
+    <small>{{ post.date | date: "%Y-%m-%d" }}</small>
+  </time>
+  <h6>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </h6>
+  <div>
+    {{ post.excerpt | strip_html | truncate: 150 }}<br>
+</article>
 {% endfor %}
