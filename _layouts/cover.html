@@ -30,6 +30,10 @@
                   {{ content }}
                 </div>
                 <div class="col-4">
+                  {% if page.permalink == "/" %}
+                  <h5 class="border-bottom py-2">Latest posts</h5>
+                  {% include helper_latest_posts.html %}
+                  {% endif %}
                   {% if page.permalink == "/events/" %}
                   <h6 class="text-uppercase border-bottom pb-3">Events</h6>
                   <ul class="list-unstyled">

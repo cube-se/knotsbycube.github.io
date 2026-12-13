@@ -1,9 +1,13 @@
 ---
-layout: default
+layout: cover
 title: Welcome to Ropes By Cube
+lead: >-
+  A personal account of my journey into rope, shaped by what I learn, experience, and reflect on along the way. These pages share my thoughts on Shibari, connection, and the meaning rope can hold for me.
+permalink: /
+category: Links
+last_modified_at: 2026-12-10
 ---
-<div class="row my-2">
-  <div class="col-6">
+<div>
     <h5 class="border-bottom py-2">Welcome to my world of ropes</h5>
     <p>Hello, and welcome to my personal journey into Shibari (縛り) / Kinbaku (緊縛) and everything surrounding ropes, the human body in ropes, and the effects they can have on a person.</p>
     <p>I'm by no means an expert. What I share here should be understood as my personal thoughts, reflections, experiences, and perspectives. They are not intended to be presented as facts, instructions, or universal truths, but rather as insights from my own ongoing journey of exploration, learning, and discovery.</p>
@@ -31,9 +35,4 @@ title: Welcome to Ropes By Cube
     <h5 class="border-bottom py-2">Resources</h5>
     <p>Under the topics <strong>Shopping</strong> and <strong>Learning</strong>, I've collected a number of resources that I've found useful along my journey. Some have helped me discover new things, while others have been valuable tools for learning and exploring.</p>
     <p>I hope you'll find them just as useful!</p>
-  </div>
-  <div class="col-6">
-    <h5 class="border-bottom py-2">Journal: Latest posts</h5>
-    {% include helper_latest_posts.html %}
-  </div>
 </div>
