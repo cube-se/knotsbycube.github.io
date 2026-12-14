@@ -1,5 +1,29 @@
+# -----------------------------------------------------------------------------
+# Site settings
+# -----------------------------------------------------------------------------
+
+lang: en
+url: "https://knotsbycube.com"
+title: Knots By Cube
+baseurl: "/"
+keywords: shibari, kinbaku, rope bondage, rope, bondage, rope art, rope play, rope techniques, rope tutorials, rope safety, rope community, rope events, rope culture
+bs_theme: dark
 description: >-
   Knots By Cube is a personal journal about Shibari and rope, sharing reflections on learning, safety, connection, and the experiences that shape one person's journey.
+
+# -----------------------------------------------------------------------------
+# Jekyll settings
+# -----------------------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    css_class: "highlight"
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
 
 plugins:
   - jekyll-feed
@@ -9,6 +33,28 @@ plugins:
 
 gems:
   - jekyll-tagging-related_posts
+
+# -----------------------------------------------------------------------------
+# Sitemap Settings
+# -----------------------------------------------------------------------------
+defaults:
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+
+# -----------------------------------------------------------------------------
+# Optional Features
+# -----------------------------------------------------------------------------
+#enable_google_analytics: true
+
+# -----------------------------------------------------------------------------
+# Analytics and search engine verification
+# -----------------------------------------------------------------------------
+
+# For Google Analytics, see https://support.google.com/analytics/answer/10447272?hl=en&ref_topic=14088998&sjid=5129943941510317771-SA#zippy=%2Cgoogle-sites
+# and follow the instructions for Google Sites. You will need to create a Google Analytics property and copy the Google tag ID.
+#google_analytics: G-Q6W2HX5TZE
 
 # -----------------------------------------------------------------------------
 # Jekyll Archives
@@ -27,10 +73,11 @@ jekyll-archives:
     category: '/archives/category/:name/'
     slug_mode: latin
 
-include:
+include: 
   - _pages
 
 exclude:
+  - .vscode/
   - .jekyll-cache/
   - gemfiles/
   - Gemfile

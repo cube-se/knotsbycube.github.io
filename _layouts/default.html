@@ -1,23 +1,23 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
-  {% include head.html %} 
-  <!-- Body -->
-  <body class="">
-    <!-- Header -->
-    {% include header.html %}
-    <!-- Navbar -->
-    {% include navbar.html %}
-    <!-- Offcanvas -->
-    {% include offcanvas.html %}
-    <!-- Content -->
-    <main>
-      <section class="container my-2">
-        <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
-          {{ content }}
-        </div>
-        {% include footer.html %}
-      </section>
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
+{% include head.html %}
+<!-- Body -->
+
+<body data-bs-spy="scroll">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <div class="container-xxl container-xl container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      {{ content }}
     </main>
+    {% include footer.html %}
+  </div>
+
 </html>
 
 {% include script.html %}

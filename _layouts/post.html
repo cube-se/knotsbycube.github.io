@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
 {% include head.html %}
 <!-- Body -->
 
-<body class="">
+<body data-bs-spy="scroll">
   <!-- Header -->
   {% include header.html %}
   <!-- Navbar -->
@@ -11,37 +11,36 @@
   <!-- Offcanvas -->
   {% include offcanvas.html %}
   <!-- Content -->
-  <main>
-    <section class="container my-2">
-      <div class="p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
-        <div class="row my-2">
-          <div class="col-8">
-            <article>
-              <header class="mb-4">
-                <nav aria-label="breadcrumb">
-                  <ol class="breadcrumb">
-                    <li class="breadcrumb-item"><a href="/">Home</a></li>
-                    <li class="breadcrumb-item"><a href="/writings/">Writings</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
-                  </ol>
-                </nav>
-                <h3 class="mb-0">{{ page.title }}</h3>
-                <small>Published on {{ page.date | date: "%B %d, %Y" }}</small>
-              </header>
-              <section id="content">
-                {{ content }}
-              </section>
-              <footer>
-              </footer>
-            </article>
-          </div>
-          <div class="col-4">
-            {% include journal_sidebar.html %}
-          </div>
+  <div class="container-xxl container-xl container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      <div class="row my-2">
+        <div class="col-8">
+          <article>
+            <header class="mb-4">
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item"><a href="/">Home</a></li>
+                  <li class="breadcrumb-item"><a href="/writings/">Writings</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
+                </ol>
+              </nav>
+              <h3 class="mb-0">{{ page.title }}</h3>
+              <small>Published on {{ page.date | date: "%B %d, %Y" }}</small>
+            </header>
+            <section id="content">
+              {{ content }}
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+        <div class="col-4">
+          {% include journal_sidebar.html %}
         </div>
       </div>
-      {% include footer.html %}
-    </section>
+    </main>
+    {% include footer.html %}
+  </div>
   </main>
 
 </html>
