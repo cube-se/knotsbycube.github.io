@@ -10,10 +10,30 @@
   {% include navbar.html %}
   <!-- Offcanvas -->
   {% include offcanvas.html %}
-  <!-- Content -->
-  <div class="container-xxl container-xl container-lg">
+  <!-- Variables -->
+  {% assign page_content = page.markdown | default: nil %}
+
+  <div class="container-lg">
     <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
-      {{ content }}
+      <div class="row my-2">
+        <div class="col-sm-12 col-md-8">
+          <article>
+            <header>
+              {% contentblock header %}
+            </header>
+            <section id="content">
+              {% include helper_page_content.html %}
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+        <div class="col-sm-12 col-md-4">
+          <sidebar>
+            {% contentblock sidebar %}
+          </sidebar>
+        </div>
+      </div>
     </main>
     {% include footer.html %}
   </div>

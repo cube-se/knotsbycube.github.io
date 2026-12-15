@@ -6,5 +6,3 @@ permalink: /thoughts_and_practices/
 category: Links
 last_modified_at: 2026-12-10
 ---
-<div>
-</div>

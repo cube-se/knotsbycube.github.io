@@ -30,6 +30,7 @@ plugins:
   - jekyll-archives
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-contentblocks
 
 gems:
   - jekyll-tagging-related_posts
