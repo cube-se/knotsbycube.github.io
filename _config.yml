@@ -31,6 +31,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-contentblocks
+  - jekyll-keepachangelog
 
 gems:
   - jekyll-tagging-related_posts
@@ -47,7 +48,7 @@ defaults:
 # -----------------------------------------------------------------------------
 # Optional Features
 # -----------------------------------------------------------------------------
-#enable_google_analytics: true
+enable_google_analytics: true
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

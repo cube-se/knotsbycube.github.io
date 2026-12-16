@@ -1,8 +1,9 @@
-source "https://rubygems.org"
+source 'https://rubygems.org'
 
 gem 'jekyll-archives'
 gem 'jekyll-contentblocks'
 gem 'jekyll-feed'
+gem 'jekyll-keepachangelog'
 gem 'jekyll-seo-tag'
 gem 'jekyll-sitemap'
 gem 'jekyll-tagging-related_posts'
