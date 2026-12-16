@@ -1,12 +1,19 @@
 <h6 class="text-uppercase border-bottom pb-3">Related Posts</h6>
 {% if site.related_posts.size >= 1 %}
-<ul class="list-unstyled">
-  {% for related_post in site.related_posts limit: 5 %}
-  <li>
+{% for related_post in site.related_posts limit: 5 %}
+<article class="mb-3">
+
+  <time datetime="{{ post.date | date_to_xmlschema }}">
+    <small>{{ related_post.date | date: "%Y-%m-%d" }}</small>
+  </time>
+  <h6>
     <a href="{{ related_post.url }}">{{ related_post.title }}</a>
-  </li>
-  {% endfor %}
-</ul>
+  </h6>
+  <div>
+    {{ related_post.excerpt | strip_html | truncate: 150 }}
+  </div>
+</article>
+{% endfor %}
 {% endif %}
 <div class="py-2"></div>
 <h6 class="text-uppercase border-bottom pb-3">Tags</h6>

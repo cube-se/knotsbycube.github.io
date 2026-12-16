@@ -9,6 +9,7 @@
     <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
   </h6>
   <div>
-    {{ post.excerpt | strip_html | truncate: 150 }}<br>
+    {{ post.excerpt | strip_html | truncate: 150 }}
+  </div>
 </article>
 {% endfor %}
