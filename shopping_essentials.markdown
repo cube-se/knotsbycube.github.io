@@ -7,8 +7,7 @@ permalink: /shopping/essentials
 category: shopping
 last_modified_at: 2026-12-10
 ---
-{% include pages_variables.html %}
-<div class="row my-2">
+><div class="row my-2">
   <div class="col-8">
     <article>
       <header>

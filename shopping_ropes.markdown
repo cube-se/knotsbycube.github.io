@@ -8,7 +8,6 @@ category: shopping
 markdown: textfile.md
 last_modified_at: 2026-12-10
 ---
-{% include pages_variables.html %}
 <div class="row my-2">
   <div class="col-8">
     <article>
