@@ -3,7 +3,7 @@ layout: default
 ---
 
 <div class="row my-2">
-  <div class="col-8">
+  <div class="col-md-12 col-lg-8">
     {% if page.type == "category" %}
     <h1>Category: {{ page.title | capitalize }}</h1>
 
@@ -41,7 +41,7 @@ layout: default
       {% endfor %}
     </ul>
   </div>
-  <div class="col-4">
+  <div class="col-md-12 col-lg-4">
     {% include journal_sidebar.html %}
   </div>
 </div>
