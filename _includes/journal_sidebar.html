@@ -4,7 +4,7 @@
 <article class="mb-3">
 
   <time datetime="{{ post.date | date_to_xmlschema }}">
-    <small>{{ related_post.date | date: "%Y-%m-%d" }}</small>
+    <small>{{ related_post.date | date: "%B %d, %Y" }}</small>
   </time>
   <h6>
     <a href="{{ related_post.url }}">{{ related_post.title }}</a>
