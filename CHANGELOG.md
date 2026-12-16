@@ -1,9 +1,5 @@
 # Changelog
 
-## [Unreleased]
-### Added
-- Something coming soon
-
 ## [1.1.0] - 2026-12-16
 ### Fixed
 - Mobile first and up design of pages.
@@ -14,3 +10,20 @@
 - Google analytics
 - fav.icons 
 - jekyll-keepachangelog lpugin
+- Add robots.txt for search engine optimization and sitemap inclusion
+### Fixed
+- Update column classes for consistent layout across archive, cover, page, and post templates
+- Update date format to "Month Day, Year" in various templates
+- Improve layout of related posts in journal sidebar and latest posts section
+- Adjust heading styles and spacing in journal sidebar and cover layout
+- Clean up cover layout by removing unused include and adjusting relative pages section
+- Replace Visual Archive with Canvas page and update navigation
+- Update Gemfile and layout files for improved content management and structure
+- Update Google Analytics tracking ID and integrate script in production environment
+- Update site configuration, layout, and content structure for improved responsiveness and SEO
+- Revamp offcanvas navigation structure and update links
+- Update meta description and JSON-LD schema for dynamic content
+- Update description in _config.yml to reflect site purpose
+- Update copyright notice to include "Knots By Cube" 
+- Correct GitHub link syntax in header
+- Update publish script permissions to make it executable

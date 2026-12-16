@@ -9,5 +9,6 @@ gem 'jekyll-sitemap'
 gem 'jekyll-tagging-related_posts'
 gem 'jekyll'
 
-gem 'http_parser.rb', '~> 0.6.0', :platforms => [:jruby]
+gem 'liquid_pluralize'
 
+gem 'http_parser.rb', '~> 0.6.0', :platforms => [:jruby]

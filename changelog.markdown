@@ -3,6 +3,7 @@ layout: cover
 title: Changelog
 lead: A chronological record of changes, updates, and improvements.
 permalink: /changelog/
+category: Links
 last_modified_at: 2026-12-10
 ---
 <div>

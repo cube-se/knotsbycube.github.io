@@ -32,6 +32,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-contentblocks
   - jekyll-keepachangelog
+  - liquid_pluralize
 
 gems:
   - jekyll-tagging-related_posts
