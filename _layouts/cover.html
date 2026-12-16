@@ -28,27 +28,30 @@
               </div>
               <div class="col-sm-12 col-md-4">
                 {% if page.permalink == "/" %}
-                <h5 class="border-bottom py-2">Latest posts</h5>
+                <h5 class="border-bottom">Latest posts</h5>
                 {% include helper_latest_posts.html %}
+                <div class="py-2"></div>
                 {% endif %}
                 {% if page.permalink == "/events/" %}
-                <h6 class="text-uppercase border-bottom pb-3">Events</h6>
+                <h6 class="text-uppercase border-bottom">Events</h6>
                 <ul class="list-unstyled">
 
                 </ul>
+                <div class="py-2"></div>
                 {% endif %}
                 {% if page.permalink == "/writings/" %}
-                <h6 class="text-uppercase border-bottom pb-3">Writings</h6>
+                <h6 class="text-uppercase border-bottom">Writings</h6>
                 {% include helper_latest_posts.html %}
+                <div class="py-2"></div>
                 {% endif %}
                 {% if page.permalink == "/learning/" %}
-                <h6 class="text-uppercase border-bottom pb-3">Learning</h6>
+                <h6 class="text-uppercase border-bottom">Learning</h6>
                 <ul class="list-unstyled">
-
                 </ul>
+                <div class="py-2"></div>
                 {% endif %}
 
-                <h6 class="text-uppercase border-bottom mt-4 pt-4 pb-3">Relative pages</h6>
+                <h6 class="text-uppercase border-bottom">Relative pages</h6>
                 <ul class="list-unstyled">
                   {% assign category_pages = site.pages | where: "category", page.category %}
                   {% for page in category_pages %}
@@ -56,6 +59,7 @@
                       }}</a></li>
                   {% endfor %}
                 </ul>
+                <div class="py-2"></div>
               </div>
             </section>
             <footer>
