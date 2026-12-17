@@ -1,8 +1,22 @@
 # Changelog
 
+## [1.1.1] - Unreleased 
+### Added
+
 ## [1.1.0] - 2026-12-16
+### Added 
+- Add robots.txt for search engine optimization and sitemap inclusion
+- Add jekyll-keepachangelog lpugin and create changelog files
 ### Fixed
 - Mobile first and up design of pages.
+- Remove unused pages_variables.html includes and streamline layout in multiple markdown files
+- Update changelog and configuration for improved site management and SEO
+- Update column classes for consistent layout across archive, cover, page, and post templates
+- Update date format to "Month Day, Year" in various templates
+- Improve layout of related posts in journal sidebar and latest posts section
+- Adjust heading styles and spacing in journal sidebar and cover layout
+- Clean up cover layout by removing unused include and adjusting relative pages section
+- Replace Visual Archive with Canvas page and update navigation%       
 
 ## [1.0.0] - 2026-12-15
 ### Added
