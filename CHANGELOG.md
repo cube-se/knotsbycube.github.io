@@ -1,7 +1,8 @@
 # Changelog
 
-## [1.1.1] - Unreleased 
+## [Unreleased] 
 ### Added
+- Update changelog structure and enhance Makefile with log command
 
 ## [1.1.0] - 2026-12-16
 ### Added 
