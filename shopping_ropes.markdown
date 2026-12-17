@@ -2,7 +2,6 @@
 layout: page
 title: The Rope Guide
 subtitle: Everything I've learned about choosing, buying and caring for rope.
-short: ropes
 permalink: /shopping/ropes
 category: shopping
 markdown: shopping_ropes.md
