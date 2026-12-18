@@ -2,9 +2,11 @@
 
 ## [Unreleased] 
 ### Added
+- Add introductory content for first-time rope event attendees
+- Add bookmarks and community resources with descriptions and links
+### Fixed 
 - Update changelog structure and enhance Makefile with log command
 - Update changelog format and enhance post metadata for clarity and consistency
-- Add introductory content for first-time rope event attendees
 
 ## [1.1.0] - 2026-12-16
 ### Added 

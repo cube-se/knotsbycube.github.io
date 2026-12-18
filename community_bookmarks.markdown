@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Links
+title: Bookmarks
 subtitle: Resources online
 category: Community
-permalink: /community/links
-markdown: links.md
+permalink: /community/bookmarks
+markdown: bookmarks.md
 last_modified_at: 2026-12-10
 ---
 
