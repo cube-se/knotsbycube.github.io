@@ -2,10 +2,10 @@
 layout: page
 title: Biography
 subtitle: Let me introduce myself
-permalink: /links/biography/
+permalink: /biography/
 category: Links
 markdown: about_me.md
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 {% contentfor header %}

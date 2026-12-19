@@ -1,3 +1,5 @@
+<img class="img-fluid" src="/assets/img/avatar.png">
+
 ##### My Journey So Far
 
 My journey with rope started about two years ago, and somewhere along the way it grew into my favourite hobby. What started as curiosity has become something that means a great deal to me. It is an ongoing journey of learning, exploring and discovering new things, both about rope and about myself.
