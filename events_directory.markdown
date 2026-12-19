@@ -8,41 +8,32 @@ category: Links
 ---
 
 {% assign sorted_events = site.data.events | sort: "date" | reverse %}
+{% assign previous_year = event.date | date: "%Y" %}
 {% for event in sorted_events %}
   {% assign event_date = event.date | date: "%Y-%m-%d" %}
+  {% assign event_year = event.date | date: "%Y" %}
   {% assign date_now = site.time | date: "%Y-%m-%d" %}
-
-  {% if event_date > date_now %}
-   <div class="border border-dark-subtle rounded p-3 my-3">
-    <h1 class="fs-5 fw-bold">{{ event.title }}</h1>
-    <ul class="list-unstyled">
-      <li>
-        <span><i class="bi bi-geo-alt pe-2" aria-hidden="true"></i>{{ event.location }}</span>
-      </li>
-      <li>
-        <span><i class="bi bi-clock pe-2" aria-hidden="true"></i>{{ event.date | date: "%B %d, %Y" }}</span>
-      </li>
-      <li>
-      <span><i class="bi bi-globe pe-2" aria-hidden="true"></i><a href="{{ event.url | escape }}" title="{{ event.title | escape }}" target="_blank" rel="nofollow noopener noreferrer" aria-label="{{ event.title | escape }}">{{ event.url | escape }}</a></span>
-      </li>
-    </ul>
-    <p>{{ event.description }}</p> 
+  {% if event_year != previous_year %}
+  <div>
+    <h1 class="fs-5 fw-bolder">{{ event_year }}</h1>
+    <hr>
   </div>
-  {% else %}
-   <div class="border border-dark-subtle rounded p-3 my-3">
-    <h1 class="fs-5 fw-bold text-secondary">{{ event.title }}</h1>
-    <ul class="list-unstyled text-secondary">
-      <li>
-        <span><i class="bi bi-geo-alt pe-2" aria-hidden="true"></i>{{ event.location }}</span>
-      </li>
-      <li>
-        <span><i class="bi bi-clock pe-2" aria-hidden="true"></i>{{ event.date | date: "%B %d, %Y" }}</span>
-      </li>
-      <li>
-      <span><i class="bi bi-globe pe-2" aria-hidden="true"></i><a href="{{ event.url | escape }}" title="{{ event.title | escape }}" target="_blank" rel="nofollow noopener noreferrer" aria-label="{{ event.title | escape }}" class="text-secondary">{{ event.url | escape }}</a></span>
-      </li>
-    </ul>
-    <p class="text-secondary">{{ event.description }}</p> 
-  </div>
+    {% assign previous_year = event_year %}
   {% endif %}
+  {% assign text_color = "" %}
+  {% if event_date < date_now %}
+    {% assign text_color = "text-secondary" %}
+  {% endif %}
+  <div class="border border-dark-subtle rounded p-3 my-3 {{ text_color }}">
+    <h2 class="fs-5 fw-bold">{{ event.title }}</h2>
+    <ul class="list-unstyled">
+      <li><i class="bi bi-geo-alt pe-2" aria-hidden="true"></i>{{ event.location }}</li>
+      <li><i class="bi bi-clock pe-2" aria-hidden="true"></i>{{ event.date | date: "%B %d, %Y" }}</li>
+      <li>
+        <i class="bi bi-globe pe-2" aria-hidden="true"></i>
+        <a href="{{ event.url | escape }}" title="{{ event.title | escape }}" target="_blank" rel="nofollow noopener noreferrer">{{ event.url | escape }}</a>
+      </li>
+    </ul>
+    <p class="mb-0">{{ event.description }}</p>
+  </div>
 {% endfor %}
