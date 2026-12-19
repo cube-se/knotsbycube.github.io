@@ -12,7 +12,8 @@ last_modified_at: 2026-12-10
 <div class="row">
 {% for item in items %}
   <div class="col-sm-6 mb-3 mb-sm-0">
-    <div class="card m-2" style="height: 12rem;">
+    <div class="card m-2" style="height: 14rem;">
+    <div class="card-header">{{ category[0] | capitalize }}</div>
       <div class="card-body">
         <h6 class="card-title">{{ item.title }}</h6>
         <p class="card-text">{{ item.description }}</p>
