@@ -7,6 +7,7 @@
 ### Fixed 
 - Update changelog structure and enhance Makefile with log command
 - Update changelog format and enhance post metadata for clarity and consistency
+- Updated the learning directory
 
 ## [1.1.0] - 2026-12-16
 ### Added 

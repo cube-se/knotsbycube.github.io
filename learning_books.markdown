@@ -1,12 +1,13 @@
 ---
 layout: cover
 title: Learning from books
-lead: Books are amazing
+lead: Books are amazing learning companions and easy to bring along on your travels. These are handpicked books that I find useful and love.
 permalink: /learning/books
 last_modified_at: 2026-12-10
 markdown: learning_books.md
 ---
 
+<div class="row">
 {% for book in site.data.books %}
   <div class="col">
     <article class="card h-100">
@@ -25,7 +26,7 @@ markdown: learning_books.md
           <a href="{{ book.url }}"
             class="card-link"
             target="_blank"
-            rel="noopener">
+            rel="noopener nofollow">
             Read more
           </a>
         {% endif %}
@@ -33,3 +34,4 @@ markdown: learning_books.md
     </article>
   </div>
 {% endfor %}
+</div>
