@@ -1,3 +1,8 @@
+{% if page.permalink contains '/biography/' %}
+<div class="mb-3 pb-3">
+  <img class="img-fluid" src="/assets/img/avatar.png">
+</div>
+{% endif %}
 <h6 class="text-uppercase border-bottom pb-3">Relative pages</h6>
 <ul class="list-unstyled">
   {% assign category_pages = site.pages | where: "category", page.category %}
