@@ -6,6 +6,7 @@
   <div class="offcanvas-body">
     <nav class="bd-links w-100">
       <ul class="bd-links-nav list-unstyled row row-cols-1">
+
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Links</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
@@ -20,9 +21,32 @@
                 category_page.title | escape }}</a>
             </li>
             {% endfor %}
-
           </ul>
         </li>
+
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Writings</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <li>
+              <a class=" bd-links-link d-inline-block rounded" href="/writings/">
+                Archives</a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
+        </li>
+        <ul class="list-unstyled fw-normal pb-2 small">
+          {% assign posts_by_date = site.posts | sort: "date" %}
+          {% for post in posts_by_date limit:15 %}
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+
+
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Events</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
@@ -39,6 +63,7 @@
             {% endfor %}
           </ul>
         </li>
+
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Community</strong>
         </li>
@@ -50,16 +75,6 @@
             category_page.title | escape }}</a>
         </li>
         {% endfor %}
-        <li class="bd-links-group py-2 col">
-          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
-        </li>
-        {% for post in site.posts limit:10 %}
-        <li>
-          <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </li>
-        {% endfor %}
-
-
       </ul>
     </nav>
   </div>

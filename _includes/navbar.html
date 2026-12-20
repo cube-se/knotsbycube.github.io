@@ -9,7 +9,7 @@
         </a>
         <ul class="dropdown-menu">
           <a class="nav-link disabled" aria-disabled="true">Latest posts</a>
-          {% for post in site.posts limit:10 %}
+          {% for post in site.posts limit:15 | sort: "date" %}
           <li>
             <a class="dropdown-item" href="{{ post.url | relative_url }}">{{ post.title }}</a>
           </li>
