@@ -1,0 +1,48 @@
+<h6 class="text-uppercase border-bottom pb-3">Please note</h6>
+<p>
+  These are personal insights from my ongoing journey of exploration, learning, and
+  discovery, not facts, instructions, or universal truths. Take what resonates with you, question what doesn't, and
+  see
+  everything I share as one person's perspective.</p>
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Post tags</h6>
+<ul class="list-unstyled">
+  {% for tag in page.tags %}
+  <li>
+    <a class="text-decoration-none" href="/archives/tag/{{ tag | slugify }}">
+      {{ tag }}
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<!-- list all categories-->
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Post categories</h6>
+<ul class="list-unstyled">
+  {% for category in site.categories %}
+  <li>
+    <a class="text-decoration-none" href="/archives/category/{{category[0] | | downcase }}">
+      {{ category[0] | downcase }}
+      ({{ category[1].size }})
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<!-- list related posts-->
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Related Posts</h6>
+{% if site.related_posts.size >= 1 %}
+{% for related_post in site.related_posts limit: 5 %}
+<article class="mb-3">
+  <time datetime="{{ post.date | date_to_xmlschema }}">
+    <small>{{ related_post.date | date: "%B %d, %Y" }}</small>
+  </time>
+  <h6>
+    <a href="{{ related_post.url }}">{{ related_post.title }}</a>
+  </h6>
+  <div>
+    {{ related_post.excerpt | strip_html | truncate: 150 }}
+  </div>
+</article>
+{% endfor %}
+{% endif %}

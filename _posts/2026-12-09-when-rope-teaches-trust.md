@@ -8,9 +8,6 @@ tags:
   - shibari
   - rigging
   - reflection
-latest_posts:
-  enabled: true
-  limit: 10
 ---
 
 There is something extraordinary about the moment when rope becomes more than just rope.

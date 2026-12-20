@@ -1,77 +1,65 @@
-def say_what?(message)
+require "fileutils"
+require "json"
+
+def prompt(message)
   print message
-  STDIN.gets.chomp
+  $stdin.gets&.strip
 end
 
-def sluggize(str)
-  str.downcase.gsub(/[^a-z0-9]+/, '-').gsub(/^-|-$/, '');
+def slugify(title)
+  title.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-+|-+\z/, "")
 end
 
-desc "Default task"
+def post_path(title, draft: false, date: Time.now)
+  slug = slugify(title)
+  filename = draft ? "#{slug}.md" : "#{date.strftime('%Y-%m-%d')}-#{slug}.md"
+  File.join(draft ? "_drafts" : "_posts", filename)
+end
+
+def create_post(title, draft: false)
+  abort "Can't create post: title must contain letters or numbers." if slugify(title).empty?
+
+  path = post_path(title, draft: draft)
+  abort "Can't create post: #{path} already exists." if File.exist?(path)
+
+  FileUtils.mkdir_p(File.dirname(path))
+  content = <<~MARKDOWN
+    ---
+    layout: post
+    title: #{title.to_json}
+    categories:
+      - example
+    tags:
+      - example
+    ---
+
+    You’ll find this #{draft ? "draft" : "post"} in the `#{draft ? "_drafts" : "_posts"}` directory.
+  MARKDOWN
+
+  File.write(path, content)
+  puts "Created #{path}"
+end
+
+desc "Show available tasks"
 task :default do
   puts "Available tasks:"
-  puts "  rake new    # Create a new post"
-  puts "  rake draft  # Create a new draft"
+  puts "  rake new    # Create a new post or draft"
+  puts "  rake draft  # Create a draft directly"
 end
 
-desc "Create a new post"
+desc "Create a new post or draft"
 task :new do
-  title     = say_what?('Title of post: ')
-  is_draft  = say_what?('Create post as draft (y/n): ')
-  case is_draft
-  when "Y"
-    filename  = "_drafts/#{sluggize title}.md"
-  else
-    filename  = "_posts/#{Time.now.strftime('%Y-%m-%d')}-#{sluggize title}.md"
-  end
+  title = prompt("Title of post: ")
+  abort "A title is required." if title.nil? || title.empty?
 
-  if File.exist? filename
-    puts "Can't create new post: \e[33m#{filename}\e[0m"
-    puts "  \e[31m- File already exists.\e[0m"
-    exit 1
-  end
-
-  File.open(filename, "w") do | post |
-    post.puts "---"
-    post.puts "layout: post"
-    post.puts "title: #{title}"
-    post.puts "categories:"
-    post.puts "tags: "
-    post.puts "latest_posts: "
-    post.puts "   enabled: true"
-    post.puts "   limit: 10"
-    post.puts "---"
-    post.puts ""
-    post.puts "You’ll find this post in your `_posts` directory"
-  end
-  puts "A new post was created for at:"
-  puts "  \e[32m#{filename}\e[0m"
+  answer = prompt("Create post as draft? (y/n): ")
+  create_post(title, draft: answer&.casecmp?("y"))
 end
 
 desc "Create a new draft"
 task :draft do
-  title     = say_what?('Title of draft: ')
-  filename  = "_drafts/#{sluggize title}.md"
+  title = prompt("Title of draft: ")
+  abort "A title is required." if title.nil? || title.empty?
 
-  if File.exist? filename
-    puts "Can't create new draft: \e[33m#{filename}\e[0m"
-    puts "  \e[31m- Path already exists.\e[0m"
-    exit 1
-  end
-
-  File.open(filename, "w") do | post |
-    post.puts "---"
-    post.puts "layout: post"
-    post.puts "title: #{title}"
-    post.puts "categories:"
-    post.puts "tags: "
-    post.puts "latest_posts: "
-    post.puts "   enabled: true"
-    post.puts "   limit: 10"
-    post.puts "---"
-    post.puts ""
-    post.puts "You’ll find this post in your `_posts` directory"
-  end
-  puts "A new draft was created for at:"
-  puts "  \e[32m#{filename}\e[0m"
+  create_post(title, draft: true)
 end

@@ -8,9 +8,6 @@ tags:
   - shibari
   - rigging
   - reflection
-latest_posts:
-  enabled: true
-  limit: 10
 ---
 
 There is a lot that goes into becoming a good rigger. Learning knots, understanding rope mechanics, practising transitions, knowing your patterns and developing an eye for composition. All of these things matter. They take time, patience and dedication.
