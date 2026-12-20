@@ -8,6 +8,7 @@
 - Update changelog structure and enhance Makefile with log command
 - Update changelog format and enhance post metadata for clarity and consistency
 - Updated the learning directory
+- Simplify event display logic, enhance year separation, and improve layout consistency
 
 ## [1.1.0] - 2026-12-16
 ### Added 
