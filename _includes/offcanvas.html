@@ -1,24 +1,26 @@
 <div class="offcanvas offcanvas-start" tabindex="-2" id="offcanvas" aria-labelledby="offcanvas">
   <div class="offcanvas-header border-bottom">
-    <h4 class="offcanvas-title">Knots By Cube</h5>
-      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    <h4 class="offcanvas-title">Knots By Cube</h4>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
   </div>
+
   <div class="offcanvas-body">
     <nav class="bd-links w-100">
       <ul class="bd-links-nav list-unstyled row row-cols-1">
-
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Links</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
             <li>
               <a class="bd-links-link d-inline-block rounded" href="/">Home</a>
             </li>
+            <!-- List pages assigned to the Links category. -->
             {% assign category_name = "Links" %}
             {% assign category_pages = site.pages | where: "category", category_name %}
             {% for category_page in category_pages %}
             <li>
-              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">{{
-                category_page.title | escape }}</a>
+              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
+                {{ category_page.title | escape }}
+              </a>
             </li>
             {% endfor %}
           </ul>
@@ -28,8 +30,7 @@
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Writings</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
             <li>
-              <a class=" bd-links-link d-inline-block rounded" href="/writings/">
-                Archives</a>
+              <a class="bd-links-link d-inline-block rounded" href="/writings/">Archives</a>
             </li>
           </ul>
         </li>
@@ -37,28 +38,38 @@
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
         </li>
-        <ul class="list-unstyled fw-normal pb-2 small">
+        <ul class="list-unstyled fw-normal small">
+          <!-- Show the 15 oldest posts first. -->
           {% assign posts_by_date = site.posts | sort: "date" %}
           {% for post in posts_by_date limit:15 %}
           <li>
-            <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
           </li>
           {% endfor %}
         </ul>
 
-
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Events</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
-            <li>
-              <a class="bd-links-link d-inline-block rounded" href="">Thoughts and practices</a>
-            </li>
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/calendar">Events this month</a></li>
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/directory">Events directory</a></li>
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/reports">Events reports</a></li>
+          </ul>
+        </li>
+
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Thoughts and practices</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <!-- List pages assigned to the Thoughts and practices category. -->
             {% assign category_name = "Thoughts and practices" %}
             {% assign category_pages = site.pages | where: "category", category_name %}
             {% for category_page in category_pages %}
             <li>
-              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">{{
-                category_page.title | escape }}</a>
+              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
+                {{ category_page.title | escape }}
+              </a>
             </li>
             {% endfor %}
           </ul>
@@ -67,12 +78,14 @@
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Community</strong>
         </li>
+        <!-- List pages assigned to the Community category. -->
         {% assign category_name = "Community" %}
         {% assign category_pages = site.pages | where: "category", category_name %}
         {% for category_page in category_pages %}
         <li>
-          <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">{{
-            category_page.title | escape }}</a>
+          <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
+            {{ category_page.title | escape }}
+          </a>
         </li>
         {% endfor %}
       </ul>
