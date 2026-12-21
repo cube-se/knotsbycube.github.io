@@ -10,6 +10,7 @@
   {% for tag in page.tags %}
   <li>
     <a class="text-decoration-none" href="/archives/tag/{{ tag | slugify }}">
+      <i class="bi bi-tag me-1 text-body" aria-hidden="true"></i>
       {{ tag }}
     </a>
   </li>
@@ -22,8 +23,9 @@
   {% for category in site.categories %}
   <li>
     <a class="text-decoration-none" href="/archives/category/{{category[0] | | downcase }}">
+      <i class="bi bi-folder2 me-1 text-body" aria-hidden="true"></i>
       {{ category[0] | downcase }}
-      ({{ category[1].size }})
+      <span class="text-muted">({{ category[1].size }})</span>
     </a>
   </li>
   {% endfor %}
@@ -34,7 +36,7 @@
 {% if site.related_posts.size >= 1 %}
 {% for related_post in site.related_posts limit: 5 %}
 <article class="mb-3">
-  <time datetime="{{ post.date | date_to_xmlschema }}">
+  <time class="text-muted" datetime="{{ post.date | date_to_xmlschema }}">
     <small>{{ related_post.date | date: "%B %d, %Y" }}</small>
   </time>
   <h6>
