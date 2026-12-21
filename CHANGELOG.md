@@ -4,11 +4,14 @@
 ### Added
 - Add introductory content for first-time rope event attendees
 - Add bookmarks and community resources with descriptions and links
+- Add events this month page, as the data grow
 ### Fixed 
 - Update changelog structure and enhance Makefile with log command
 - Update changelog format and enhance post metadata for clarity and consistency
 - Updated the learning directory
 - Simplify event display logic, enhance year separation, and improve layout consistency
+- Enhance post creation logic, streamline sidebar inclusion, and update post metadata
+- Update navbar with new events links, enhance offcanvas structure
 
 ## [1.1.0] - 2026-12-16
 ### Added 
