@@ -3,10 +3,19 @@
   <img class="img-fluid" src="/assets/img/avatar.png">
 </div>
 {% endif %}
+<!-- Relative pages -->
 <h6 class="text-uppercase border-bottom pb-3">Relative pages</h6>
 <ul class="list-unstyled">
   {% assign category_pages = site.pages | where: "category", page.category %}
   {% for page in category_pages %}
-  <li><a class="text-decoration-none" href="{{ page.url | relative_url }}">{{ page.title | capitalize }}</a></li>
+  <li>
+    <a class="text-decoration-none" href="{{ page.url | relative_url }}">
+      <i class="bi bi-link-45deg me-1 text-body" aria-hidden="true"></i>
+      {{ page.title | capitalize }}
+    </a>
+  </li>
   {% endfor %}
 </ul>
+<!-- Latest posts -->
+<h6 class="text-uppercase border-bottom pb-3">Latest posts</h6>
+{% include helper_latest_posts.html %}

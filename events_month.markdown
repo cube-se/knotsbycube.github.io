@@ -5,7 +5,8 @@ permalink: /events/calendar
 subtitle: Discover upcoming events and gatherings.
 lead: Discover the world of Shibari through events, workshops, gatherings and community meetups. Whether you're just starting your journey or have years of experience with rope, there's always something new to explore, learn and experience. 
 category: Links
-sidebar: false
+sidebar: true
+relative_pages: true
 ---
 <div>
 {% assign current_month = site.time | date: "%Y-%m" %}

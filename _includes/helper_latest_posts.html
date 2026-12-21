@@ -2,7 +2,7 @@
 
 {% for post in posts limit: 20 %}
 <article class="mb-3">
-  <time datetime="{{ post.date | date_to_xmlschema }}">
+  <time class="text-muted" datetime="{{ post.date | date_to_xmlschema }}">
     <small>{{ post.date | date: "%B %d, %Y" }}</small>
   </time>
   <h6>

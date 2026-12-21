@@ -1,0 +1,37 @@
+# Add one entry per event review. Use a rating from 1 (poor) to 5 (excellent).
+# - date: YYYY-MM-DD
+#   title: Event title
+#   rating: 4
+#   review: >
+#     Your thoughts about the event.
+
+- date: 2026-12-06
+  title: Rep Jam Norrköping 
+  rating: 4
+  review: >
+    It's an open and friendly group. The event starts with an introduction
+    where everyone can share what they're looking to explore. It's a great
+    place to meet new friends. I would recommend it to anyone interested in rope play, regardless of experience level. 
+    The organizers are welcoming and create a safe environment for everyone.
+
+- date: 2026-10-31
+  title: 'Kontraster: Repfester i Fabriken - Sensationer'
+  rating: 3
+  review: >
+    The location was amazing, and the room itself was wonderful. The
+    sensations offered to visitors made for a great experience. It was a
+    little cold, though, and noise from another party at the same venue was
+    quite distracting.Not as many people as I expected, but the ones who were there were very friendly and welcoming. 
+    Overall, it was a good experience, but I think it could have been better with a
+    warmer atmosphere and less noise.
+
+- date: 2026-09-12
+  title: 'Kontraster: Repfester i Fabriken'
+  rating: 4
+  review: >
+    The event was well-organized and had a great atmosphere. The location was
+    perfect for the event, and the organizers did a great job of creating a
+    welcoming environment. The people I met were friendly and open-minded, and
+    I had a great time exploring new sensations. Overall, it was a fantastic
+    experience, and I would definitely recommend it to anyone interested in
+    rope play.

@@ -4,6 +4,7 @@ title: Shopping reviews
 subtitle: Honest opinions on products, brands and experiences
 permalink: /shopping/reviews
 last_modified_at: 2026-12-10
+category: Shopping
 ---
 
 {% contentfor header %}

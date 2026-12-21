@@ -8,7 +8,7 @@ permalink: /writings/
 category: Links
 last_modified_at: 2026-12-10
 ---
-<div>
+<article>
   {% assign posts = site.posts | where_exp: "post", "post.published != false" %}
   {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
   {% for year in posts_by_year %}
@@ -28,4 +28,4 @@ last_modified_at: 2026-12-10
       {% endfor %}
     {% endfor %}
   {% endfor %}
-</div>
+</article>
