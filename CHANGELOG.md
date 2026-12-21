@@ -5,7 +5,7 @@
 - Add introductory content for first-time rope event attendees
 - Add bookmarks and community resources with descriptions and links
 - Add events this month page, as the data grow
-### Fixed 
+- Add event reviews and enhance event- related pages with improved structure and styling-
 - Update changelog structure and enhance Makefile with log command
 - Update changelog format and enhance post metadata for clarity and consistency
 - Updated the learning directory
