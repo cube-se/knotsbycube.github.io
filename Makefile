@@ -1,12 +1,16 @@
-.PHONY: run
-run:
-	jekyll serve --drafts --livereload --host
+JEKYLL ?= bundle exec jekyll
+HOST ?= 0.0.0.0
 
-log: 
-	git log -15 --pretty=format:"%s" | sed -E 's/^(refactor|feat|fix): //' |sed 's/^/- /'
+.PHONY: run clean log publish
+
+run:
+	$(JEKYLL) serve --drafts --livereload --host $(HOST)
 
 clean:
-	jekyll clean
+	$(JEKYLL) clean
+
+log:
+	git log -15 --format=%s | sed -E 's/^(refactor|feat|fix): //' | sed 's/^/- /'
 
 publish:
 	./scripts/publish.sh
