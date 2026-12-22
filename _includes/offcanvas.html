@@ -5,6 +5,7 @@
   </div>
 
   <div class="offcanvas-body">
+    <!-- Primary navigation groups for site pages, posts, and events. -->
     <nav class="bd-links w-100">
       <ul class="bd-links-nav list-unstyled row row-cols-1">
         <li class="bd-links-group py-2 col">
@@ -29,6 +30,7 @@
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Writings</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
+            <!-- Open the full writings archive. -->
             <li>
               <a class="bd-links-link d-inline-block rounded" href="/writings/">Archives</a>
             </li>
@@ -37,25 +39,32 @@
 
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
+          <ul class="list-unstyled fw-normal small">
+            <!-- Show the 15 oldest posts first, sorted by publication date. -->
+            {% assign posts_by_date = site.posts | sort: "date" %}
+            {% for post in posts_by_date limit:15 %}
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">
+                {{ post.title }}
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
         </li>
-        <ul class="list-unstyled fw-normal small">
-          <!-- Show the 15 oldest posts first. -->
-          {% assign posts_by_date = site.posts | sort: "date" %}
-          {% for post in posts_by_date limit:15 %}
-          <li>
-            <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">
-              {{ post.title }}
-            </a>
-          </li>
-          {% endfor %}
-        </ul>
 
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Events</strong>
           <ul class="list-unstyled fw-normal pb-2 small">
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/calendar">Events this month</a></li>
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/directory">Events directory</a></li>
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/reports">Events reports</a></li>
+            <!-- Keep event page links explicit so their order stays predictable. -->
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/events/calendar">Events this month</a>
+            </li>
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/events/directory">Events directory</a>
+            </li>
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/events/reports">Events reports</a>
+            </li>
           </ul>
         </li>
 
@@ -77,17 +86,19 @@
 
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Community</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <!-- List pages assigned to the Community category. -->
+            {% assign category_name = "Community" %}
+            {% assign category_pages = site.pages | where: "category", category_name %}
+            {% for category_page in category_pages %}
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
+                {{ category_page.title | escape }}
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
         </li>
-        <!-- List pages assigned to the Community category. -->
-        {% assign category_name = "Community" %}
-        {% assign category_pages = site.pages | where: "category", category_name %}
-        {% for category_page in category_pages %}
-        <li>
-          <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
-            {{ category_page.title | escape }}
-          </a>
-        </li>
-        {% endfor %}
       </ul>
     </nav>
   </div>

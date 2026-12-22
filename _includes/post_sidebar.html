@@ -11,7 +11,8 @@
   <li>
     <a class="text-decoration-none" href="/archives/tag/{{ tag | slugify }}">
       <i class="bi bi-tag me-1 text-body" aria-hidden="true"></i>
-      {{ tag }}
+      {{ tag | downcase }}
+      <span class="text-muted">({{ tag.size }})</span>
     </a>
   </li>
   {% endfor %}
@@ -20,12 +21,12 @@
 <div class="py-2"></div>
 <h6 class="text-uppercase border-bottom pb-3">Post categories</h6>
 <ul class="list-unstyled">
-  {% for category in site.categories %}
+  {% for category in page.categories %}
   <li>
     <a class="text-decoration-none" href="/archives/category/{{category[0] | | downcase }}">
       <i class="bi bi-folder2 me-1 text-body" aria-hidden="true"></i>
-      {{ category[0] | downcase }}
-      <span class="text-muted">({{ category[1].size }})</span>
+      {{ category | downcase }}
+      <span class="text-muted">({{ category.size }})</span>
     </a>
   </li>
   {% endfor %}
