@@ -11,6 +11,18 @@ description: >-
   Knots By Cube is a personal journal about Shibari and rope, sharing reflections on learning, safety, connection, and the experiences that shape one person's journey.
 
 # -----------------------------------------------------------------------------
+# SEO settings
+# -----------------------------------------------------------------------------
+author:
+  name: Knots By Cube
+  url: https://knotsbycube.com/
+logo: /assets/img/avatar.png
+social:
+  name: Knots By Cube
+  links:
+    - https://github.com/cube-se/knotsbycube.github.io
+
+# -----------------------------------------------------------------------------
 # Jekyll settings
 # -----------------------------------------------------------------------------
 markdown: kramdown

@@ -14,6 +14,8 @@
 - Simplify event listings, separate them by year, and improve layout consistency.
 - Streamline post creation and sidebar inclusion, and update post metadata.
 - Update the navbar with event links and improve the offcanvas menu.
+- Update SEO settings and streamline head section for improved performance
+
 ## [1.1.0] - 2026-12-16
 ### Added 
 - Add robots.txt to support search engine indexing and sitemap inclusion.
