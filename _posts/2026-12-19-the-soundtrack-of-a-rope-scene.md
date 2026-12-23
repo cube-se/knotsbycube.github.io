@@ -7,6 +7,10 @@ categories:
 tags: 
   - music
   - scene
+  - shibari
+  - techno
+  - ebm
+  - gothic
 ---
 
 I'm a person who is deeply into music. It influences a lot of my life, and I rarely find myself without some kind of soundtrack playing in the background. In the gym, it's usually upbeat, high-energy music or aggressive metal that pushes me through another set and keeps me motivated. Music has a way of putting me in the right mindset, whatever I'm doing.

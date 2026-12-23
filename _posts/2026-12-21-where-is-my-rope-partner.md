@@ -4,11 +4,15 @@ title: "Where Is My Rope Partner?"
 categories:
   - scene
   - community
+  - relationships
 tags:
   - partner
   - rope
   - connection
   - communication
+  - dating
+  - trust
+  - consent
 ---
 
 Finding someone who fits you romantically can already be difficult. Add the hope that they will also share your interest in rope, and dating apps like Hinge or Tinder can start to feel like an especially narrow search. Of course, people do meet partners there who share their interests. But a dating profile doesn't always tell you whether you'll feel at ease tying together, communicate well, or want the same things from rope.

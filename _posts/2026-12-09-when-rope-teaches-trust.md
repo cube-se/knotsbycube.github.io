@@ -7,7 +7,10 @@ categories:
 tags:
   - shibari
   - rigging
-  - reflection
+  - trust
+  - communication
+  - vulnerability
+  - connection
 ---
 
 There is something extraordinary about the moment when rope becomes more than just rope.

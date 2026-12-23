@@ -4,10 +4,13 @@ title: 'What Makes a Good Rigger?'
 categories:
   - reflections
   - shibari
+  - practice
 tags:
-  - shibari
   - rigging
-  - reflection
+  - communication
+  - consent
+  - listening
+  - trust
 ---
 
 There is a lot that goes into becoming a good rigger. Learning knots, understanding rope mechanics, practising transitions, knowing your patterns and developing an eye for composition. All of these things matter. They take time, patience and dedication.

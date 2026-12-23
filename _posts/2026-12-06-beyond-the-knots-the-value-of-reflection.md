@@ -3,8 +3,13 @@ layout: post
 title: The Value of Reflection
 categories:
   - reflections
+  - practice
 tags:
   - reflection
+  - learning
+  - shibari
+  - rigging
+  - communication
 ---
 
 Learning Shibari is a journey. We practise knots, explore new patterns, study transitions and challenge ourselves with techniques we haven't mastered yet. We spend hours learning how ropes behave, how bodies move and how to create the experiences we want to share.

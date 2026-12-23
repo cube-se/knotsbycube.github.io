@@ -8,6 +8,9 @@ categories:
 tags: 
   - practice
   - knots
+  - rope
+  - rigging
+  - bamboo
 ---
 
 They say that practice makes perfect, and just like anything else, this is absolutely true when it comes to rope. There are plenty of things you can practice on your own, without having a partner to tie. My personal favourite is practising knots. I enjoy working on perfecting the way my hands move, until tying becomes almost second nature and I no longer have to consciously think about every movement.
