@@ -18,8 +18,8 @@ last_modified_at: 2026-12-10
       <h6 class="ps-4">{{ month.items.first.date | date: "%B" }}</h6>
       {% for post in month.items %}
         <li class="nav-link ps-5">
-          <small>
-            {{ post.date | date: "%Y %m %d" }}
+          <small class="me-2">
+            {{ post.date | date: "%d" }}
           </small>
           <a href="{{ post.url | relative_url }}">
             {{ post.title }}

@@ -12,7 +12,6 @@
     <a class="text-decoration-none" href="/archives/tag/{{ tag | slugify }}">
       <i class="bi bi-tag me-1 text-body" aria-hidden="true"></i>
       {{ tag | downcase }}
-      <span class="text-muted">({{ tag.size }})</span>
     </a>
   </li>
   {% endfor %}
