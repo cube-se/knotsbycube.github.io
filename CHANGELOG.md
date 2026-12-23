@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 ### Added 
+- Add initial README with project overview, requirements, and build instructions.
 ### Changed 
 
 ## [1.3.0] - 2026-12-23
