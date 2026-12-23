@@ -1,6 +1,10 @@
 # Changelog
 
 ## [Unreleased]
+### Added 
+### Changed 
+
+## [1.3.0] - 2026-12-23
 ### Added
 - Add introductory content for people attending a rope event for the first time.
 - Add bookmarks and community resources with descriptions and links.
@@ -14,7 +18,8 @@
 - Simplify event listings, separate them by year, and improve layout consistency.
 - Streamline post creation and sidebar inclusion, and update post metadata.
 - Update the navbar with event links and improve the offcanvas menu.
-- Update SEO settings and streamline head section for improved performance
+- Update SEO settings and streamline head section for improved performance.
+- Enhance header title clarity, limit latest posts displayed, and update sidebar tag display for improved readability.
 
 ## [1.1.0] - 2026-12-16
 ### Added 
