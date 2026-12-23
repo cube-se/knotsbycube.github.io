@@ -1,53 +1,56 @@
 # Changelog
 
-## [Unreleased] 
+## [Unreleased]
 ### Added
-- Add introductory content for first-time rope event attendees
-- Add bookmarks and community resources with descriptions and links
-- Add events this month page, as the data grow
-- Add event reviews and enhance event- related pages with improved structure and styling-
-- Update changelog structure and enhance Makefile with log command
-- Update changelog format and enhance post metadata for clarity and consistency
-- Updated the learning directory
-- Simplify event display logic, enhance year separation, and improve layout consistency
-- Enhance post creation logic, streamline sidebar inclusion, and update post metadata
-- Update navbar with new events links, enhance offcanvas structure
+- Add introductory content for people attending a rope event for the first time.
+- Add bookmarks and community resources with descriptions and links.
+- Add a page listing events taking place this month.
+- Add event reviews and improve the layout of related event pages.
+- Add pages for biography, events, community, learning, shopping, and thoughts.
+### Fixed
+- Fix the changelog structure and add a Makefile command for viewing it.
+- Improve post metadata for clarity and consistency.
+- Update the learning directory.
+- Simplify event listings, separate them by year, and improve layout consistency.
+- Streamline post creation and sidebar inclusion, and update post metadata.
+- Update the navbar with event links and improve the offcanvas menu.
+- Update SEO settings and streamline head section for improved performance
 
 ## [1.1.0] - 2026-12-16
 ### Added 
-- Add robots.txt for search engine optimization and sitemap inclusion
-- Add jekyll-keepachangelog lpugin and create changelog files
+- Add robots.txt to support search engine indexing and sitemap inclusion.
+- Add the Jekyll Keep a Changelog plugin and create changelog files.
 ### Fixed
-- Mobile first and up design of pages.
-- Remove unused pages_variables.html includes and streamline layout in multiple markdown files
-- Update changelog and configuration for improved site management and SEO
-- Update column classes for consistent layout across archive, cover, page, and post templates
-- Update date format to "Month Day, Year" in various templates
-- Improve layout of related posts in journal sidebar and latest posts section
-- Adjust heading styles and spacing in journal sidebar and cover layout
-- Clean up cover layout by removing unused include and adjusting relative pages section
-- Replace Visual Archive with Canvas page and update navigation%       
+- Make page layouts mobile-first and responsive at larger breakpoints.
+- Remove unused pages_variables.html includes and streamline layouts across Markdown pages.
+- Improve site management and SEO through changelog and configuration updates.
+- Standardize column classes across archive, cover, page, and post layouts.
+- Use the "Month Day, Year" date format across templates.
+- Improve related-post layouts in the journal sidebar and latest-posts section.
+- Refine heading styles and spacing in the journal sidebar and cover layout.
+- Remove an unused include and simplify the relative-pages section in the cover layout.
+- Replace the Visual Archive with the Canvas page and update navigation.
 
 ## [1.0.0] - 2026-12-15
 ### Added
-- Initial design of diffrent layouts
-- Google analytics
-- fav.icons 
-- jekyll-keepachangelog lpugin
-- Add robots.txt for search engine optimization and sitemap inclusion
+- Create the initial designs for the site's layouts.
+- Add Google Analytics.
+- Add favicons.
+- Add the Jekyll Keep a Changelog plugin.
+- Add robots.txt to support search engine indexing and sitemap inclusion.
 ### Fixed
-- Update column classes for consistent layout across archive, cover, page, and post templates
-- Update date format to "Month Day, Year" in various templates
-- Improve layout of related posts in journal sidebar and latest posts section
-- Adjust heading styles and spacing in journal sidebar and cover layout
-- Clean up cover layout by removing unused include and adjusting relative pages section
-- Replace Visual Archive with Canvas page and update navigation
-- Update Gemfile and layout files for improved content management and structure
-- Update Google Analytics tracking ID and integrate script in production environment
-- Update site configuration, layout, and content structure for improved responsiveness and SEO
-- Revamp offcanvas navigation structure and update links
-- Update meta description and JSON-LD schema for dynamic content
-- Update description in _config.yml to reflect site purpose
-- Update copyright notice to include "Knots By Cube" 
-- Correct GitHub link syntax in header
-- Update publish script permissions to make it executable
+- Standardize column classes across archive, cover, page, and post layouts.
+- Use the "Month Day, Year" date format across templates.
+- Improve related-post layouts in the journal sidebar and latest-posts section.
+- Refine heading styles and spacing in the journal sidebar and cover layout.
+- Remove an unused include and simplify the relative-pages section in the cover layout.
+- Replace the Visual Archive with the Canvas page and update navigation.
+- Update the Gemfile and layouts to improve content management and structure.
+- Update the Google Analytics tracking ID and load the tracking script in production.
+- Improve responsiveness and SEO through site configuration, layout, and content updates.
+- Restructure offcanvas navigation and update its links.
+- Make the meta description and JSON-LD schema dynamic.
+- Update the site description in _config.yml.
+- Update the copyright notice to include "Knots By Cube".
+- Correct the GitHub link in the header.
+- Make the publish script executable.
