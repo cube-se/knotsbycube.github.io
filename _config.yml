@@ -23,6 +23,15 @@ social:
     - https://github.com/cube-se/knotsbycube.github.io
 
 # -----------------------------------------------------------------------------
+# Social Media Links
+# -----------------------------------------------------------------------------
+
+social_links:
+  - name: Instagram
+    url: https://instagram.com/knots_by_cube
+    logo: fs-2 bi bi-instagram
+
+# -----------------------------------------------------------------------------
 # Jekyll settings
 # -----------------------------------------------------------------------------
 markdown: kramdown
