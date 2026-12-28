@@ -3,7 +3,8 @@
 ## [Unreleased]
 ### Added 
 - Add initial README with project overview, requirements, and build instructions.
-- Adds a RSS Feed link.
+- Add a RSS Feed link.
+- Add a Sitemap link. 
 ### Changed 
 
 ## [1.3.0] - 2026-12-23
