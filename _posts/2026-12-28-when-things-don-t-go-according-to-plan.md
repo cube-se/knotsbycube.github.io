@@ -53,7 +53,7 @@ Some of the most memorable moments in a scene are the ones I never planned for. 
 
 And perhaps that's exactly what makes them so special. When I allow myself to step away from the structure in my head and embrace what's happening in front of me, I sometimes discover something far more beautiful than what I originally imagined. It reminds me that not everything needs to be planned, polished or perfected. There is something incredibly rewarding about finding beauty in the unexpected, accepting the imperfections and recognising that some of the best experiences come from simply being present and allowing things to unfold. Those are often the moments that stay with me long after the ropes have been put away.
 
-#####A lesson for every rigger
+##### A lesson for every rigger
 If there is one lesson I would like every rigger to take away, it's that the experience will always matter more than executing a perfect pattern. It's easy to become caught up in techniques, transitions, symmetry and the ideas we build in our heads. We want things to look a certain way, follow a certain structure and turn out exactly as imagined. 
 
 But shibari is so much more than that. It's about the connection between two people, the trust they build, the emotions they share and the experience they create together. A beautifully executed pattern means very little if we lose sight of the person in the ropes along the way. 
