@@ -6,6 +6,7 @@
 - Add a RSS Feed link.
 - Add a Sitemap link. 
 ### Changed 
+- Update header to use dynamic site title.
 
 ## [1.3.0] - 2026-12-23
 ### Added

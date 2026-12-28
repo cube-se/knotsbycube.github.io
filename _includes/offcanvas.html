@@ -40,8 +40,8 @@
         <li class="bd-links-group py-2 col">
           <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
           <ul class="list-unstyled fw-normal small">
-            <!-- Show the 10 oldest posts first, sorted by publication date. -->
-            {% assign posts_by_date = site.posts | sort: "date" %}
+            <!-- Show the 10 newest posts first, sorted by publication date. -->
+            {% assign posts_by_date = site.posts | sort: "date" | reverse %}
             {% for post in posts_by_date limit:10 %}
             <li>
               <a class="bd-links-link d-inline-block rounded" href="{{ post.url | relative_url }}">
