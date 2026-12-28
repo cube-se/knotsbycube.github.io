@@ -5,7 +5,7 @@
 lang: en
 url: 'https://knotsbycube.com'
 title: Knots By Cube
-baseurl: "/"
+baseurl: ""
 bs_theme: dark
 description: >-
   Knots By Cube is a personal journal about Shibari and rope, sharing reflections on learning, safety, connection, and the experiences that shape one person's journey.
@@ -52,15 +52,11 @@ gems:
 # Sitemap Settings
 # -----------------------------------------------------------------------------
 defaults:
-  - scope:
-      path: 'assets'
+  -
+    scope:
+      path: "assets/**/*"
     values:
       sitemap: false
-
-# -----------------------------------------------------------------------------
-# Optional Features
-# -----------------------------------------------------------------------------
-enable_google_analytics: true
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -68,6 +64,7 @@ enable_google_analytics: true
 
 # For Google Analytics, see https://support.google.com/analytics/answer/10447272?hl=en&ref_topic=14088998&sjid=5129943941510317771-SA#zippy=%2Cgoogle-sites
 # and follow the instructions for Google Sites. You will need to create a Google Analytics property and copy the Google tag ID.
+enable_google_analytics: true
 google_analytics: GTM-WCFKWC36
 
 # -----------------------------------------------------------------------------
