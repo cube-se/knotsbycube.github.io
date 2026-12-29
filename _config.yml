@@ -4,6 +4,7 @@
 
 lang: en
 url: 'https://knotsbycube.com'
+domain: 'knotsbycube.com'
 title: Knots By Cube
 baseurl: ""
 bs_theme: dark
@@ -77,6 +78,7 @@ defaults:
 # For Google Analytics, see https://support.google.com/analytics/answer/10447272?hl=en&ref_topic=14088998&sjid=5129943941510317771-SA#zippy=%2Cgoogle-sites
 # and follow the instructions for Google Sites. You will need to create a Google Analytics property and copy the Google tag ID.
 enable_google_analytics: true
+
 google_analytics: GTM-WCFKWC36
 
 # -----------------------------------------------------------------------------

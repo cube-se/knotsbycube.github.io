@@ -82,7 +82,14 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   gtag('js', new Date());
-
+  gtag('set', 'allow_google_signals', true);
+  gtag('set', 'allow_ad_personalization_signals', true);
+  gtag('set', 'content_group', '{{ page.permalink }}');
+  gtag('set', 'cookie_domain', '{{ site.domain }}');
+  gtag('set', 'cookie_flags', 'SameSite=None;Secure');
+  gtag('set', 'language', 'en-us');
+  gtag('set', 'page_location', '{{ site.url }}{{ page.permalink | default: page.url }}');
+  gtag('set', 'page_title', '{{ page.title }}');
   gtag('config', '{{ site.google_analytics }}');
 </script>
 {% endif %}
