@@ -35,12 +35,42 @@ Outside the ropes, 2026 brought some of the hardest changes I've faced. I ended 
 - **Community:** attend jams, learn from others, and share knowledge.
 - **Rest and balance:** notice when to pause and avoid turning practice into a chore.
 
-##### Make each one actionable
-   For each resolution, say what it means in practice and how you’ll know you’re following through. Keep the goals small enough to revisit during the year.
+**Practice**
+- Set aside regular time for rope practice without making every session goal-oriented.
+- Revisit fundamental ties, transitions, and techniques to build confidence and consistency.
+- Explore at least one new technique, pattern, or position that sparks my curiosity.
+- Allow myself to experiment, make mistakes, and learn through play.
 
-##### What you’re leaving behind
-   A few things you want less of—such as rushing, comparing your progress, or chasing complexity over connection.
+**Safety and communication**
+- Make negotiation and expectations a natural part of every session.
+- Create space for honest check-ins before, during, and after tying.
+- Give aftercare the same attention and importance as the actual rope session.
+- Keep developing my ability to listen, communicate, and adapt to my partner.
+
+**Creativity**
+- Experiment with new sequences, compositions, and visual expressions.
+- Try ideas without worrying about whether they are technically impressive.
+- Explore collaborations and find inspiration in different perspectives.
+- Document and share the ideas and experiences that feel meaningful.
+
+**Community**
+- Attend rope jams, workshops, and events regularly.
+- Meet new people and build connections within the rope community.
+- Learn from others without comparing my abilities or progress to theirs.
+- Share my own experiences, knowledge, and mistakes to help others grow.
+
+**Rest and balance**
+- Keep rope enjoyable rather than turning it into another obligation.
+- Recognise when I need a break and give myself permission to pause.
+- Make room for spontaneous sessions instead of always planning or pursuing goals.
+- Remember that not every session needs to produce progress, new skills, or beautiful results. Sometimes enjoying the moment is enough.
+
+##### What I'm leaving behind
+I'm leaving behind the need to compare my work with others, the pressure to constantly improve, and the idea that everything needs to be more advanced, complicated, or impressive. In 2027, I want to make room for fun, curiosity, and exploration. I want to spend more time discovering ropes, exploring connections, experimenting with ideas, and enjoying the experiences along the way. I don't need to follow anyone else's path or measure my progress against someone else's achievements. I want to stay true to what inspires me, do what makes me happy, and remember why I fell in love with ropes in the first place. Let's make 2027 a year of play, connection, discovery, and genuine enjoyment.
 
 ##### Closing
-   End with a simple reminder that rope is a practice, and the year doesn’t have to be mapped out all at once.
+2026 has been a year full of change, both professionally and personally. A year of new experiences, challenges, lessons, and adjustments. While change brings opportunities, it also takes energy. As I look towards 2027, I hope for a little more stability, a chance to settle into everything that has changed, and more room to put my energy into the things that truly inspire me.
 
+One of my biggest hopes for the coming year is to give ropes more space in my life. Not necessarily with bigger ambitions or more demanding goals, but with more opportunities to explore, learn, connect, and simply enjoy the journey. I also hope to travel more for rope, meet new people, discover different perspectives, and experience rope communities beyond my own. Copenhagen and Berlin are high on my list, and I'm genuinely looking forward to exploring their scenes.
+
+Above all, I want 2027 to be a year of stability, curiosity, meaningful connections, and fun. A year where I remember to enjoy the ropes, the people, and all the unexpected moments along the way.
