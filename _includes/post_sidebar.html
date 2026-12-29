@@ -5,6 +5,7 @@
   see
   everything I share as one person's perspective.</p>
 <div class="py-2"></div>
+
 <h6 class="text-uppercase border-bottom pb-3">Post tags</h6>
 <ul class="list-unstyled">
   {% for tag in page.tags %}
@@ -16,13 +17,14 @@
   </li>
   {% endfor %}
 </ul>
+
 <!-- list all categories-->
 <div class="py-2"></div>
 <h6 class="text-uppercase border-bottom pb-3">Post categories</h6>
 <ul class="list-unstyled">
   {% for category in page.categories %}
   <li>
-    <a class="text-decoration-none" href="/archives/category/{{category[0] | | downcase }}">
+    <a class="text-decoration-none" href="/archives/category/{{category | downcase }}">
       <i class="bi bi-folder2 me-1 text-body" aria-hidden="true"></i>
       {{ category | downcase }}
       <span class="text-muted">({{ category.size }})</span>
@@ -30,8 +32,9 @@
   </li>
   {% endfor %}
 </ul>
-<!-- list related posts-->
+
 <div class="py-2"></div>
+<!-- list related posts-->
 <h6 class="text-uppercase border-bottom pb-3">Related Posts</h6>
 {% if site.related_posts.size >= 1 %}
 {% for related_post in site.related_posts limit: 5 %}
@@ -48,5 +51,5 @@
 </article>
 {% endfor %}
 {% endif %}
-
+<div class="py-2"></div>
 {% include helper_social_media_links.html %}

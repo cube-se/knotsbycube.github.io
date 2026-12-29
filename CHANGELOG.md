@@ -7,6 +7,7 @@
 - Add a Sitemap link. 
 ### Changed 
 - Update header to use dynamic site title.
+- Update social media links styling and improve layout consistency.
 
 ## [1.3.0] - 2026-12-23
 ### Added
