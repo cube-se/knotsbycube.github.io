@@ -12,19 +12,19 @@ last_modified_at: 2026-12-10
   {% assign posts = site.posts | where_exp: "post", "post.published != false" %}
   {% assign posts_by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
   {% for year in posts_by_year %}
-    <h5 class="ps-2">{{ year.name }}</h5>
+    <h1 class="ps-2 fs-1">{{ year.name }}</h1>
     {% assign posts_by_month = year.items | group_by_exp: "post", "post.date | date: '%m'" %}
     {% for month in posts_by_month %}
-      <h6 class="ps-4">{{ month.items.first.date | date: "%B" }}</h6>
+      <h1 class="ps-2 fs-2">{{ month.items.first.date | date: "%B" }}</h1>
       {% for post in month.items %}
-        <li class="nav-link ps-5">
-          <small class="me-2">
+        <div class="d-flex align-items-center nav-link ps-5">
+          <span class="fs-3 text-muted me-2">
             {{ post.date | date: "%d" }}
-          </small>
+          </span>
           <a href="{{ post.url | relative_url }}">
             {{ post.title }}
           </a>
-        </li>
+        </div>
       {% endfor %}
     {% endfor %}
   {% endfor %}

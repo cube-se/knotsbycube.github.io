@@ -1,10 +1,15 @@
 <!-- Social media links -->
-<h6 class="text-uppercase border-bottom pb-3">Social media</h6>
-{% for social in site.social_links %}
-<div class="d-flex align-items-center">
+<h6 class="text-uppercase border-bottom pb-3">Social media links</h6>
+<div class="d-flex justify-content-start align-items-center gap-4">
+  {% for social in site.social_links %}
   <a class="d-flex align-items-center text-decoration-none" href="{{ social.url | escape }}" target="_blank"
     rel="nofollow noopener noreferrer">
-    <i class="{{ social.logo }} me-1 text-body" aria-hidden="true"></i>
+    {% if social.svg %}
+    <span class="d-inline-block text-body" role="img" aria-label="{{ social.name | escape }}"
+      style="width: 3rem; height: 3rem; background-color: currentColor; -webkit-mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat; mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat;"></span>
+    {% else %}
+    <i class="{{ social.logo }} text-body fs-1" aria-hidden="true"></i>
+    {% endif %}
   </a>
+  {% endfor %}
 </div>
-{% endfor %}

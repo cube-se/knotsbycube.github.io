@@ -21,7 +21,7 @@
             <section id="content" class="row my-4">
               <div class="col-12">
                 <h1 class="display-4 fw-bolder">{{ page.title }}</h1>
-                <p class="lead my-3">{{ page.lead }}</p>
+                <p class="fs-3 lead my-3">{{ page.lead }}</p>
               </div>
               {% unless page.sidebar == false %}
               <div class="col-md-12 col-lg-8">
@@ -32,12 +32,9 @@
               </div>
               {% unless page.sidebar == false %}
               <div class="col-md-12 col-lg-4">
-                {% if page.permalink == "/events/" %}
-                {% endif %}
-                {% if page.permalink == "/writings/" %}
-                {% endif %}
-                {% if page.permalink == "/learning/" %}
-                {% endif %}
+                {% include helper_social_media_links.html %}
+                <div class="py-2"></div>
+                {% include helper_latest_posts.html %}
                 <!-- Relative pages -->
                 {% if page.relative_pages %}
                 <h6 class="text-uppercase border-bottom">Relative pages</h6>
@@ -52,10 +49,6 @@
                   </li>
                   {% endfor %}
                 </ul>
-                <div class="py-2"></div>
-                <!-- Latest posts -->
-                <h6 class="text-uppercase border-bottom pb-3">Latest posts</h6>
-                {% include helper_latest_posts.html %}
                 {% endif %}
                 {% endunless %}
               </div>
