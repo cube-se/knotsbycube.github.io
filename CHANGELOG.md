@@ -5,8 +5,10 @@
 - Add initial README with project overview, requirements, and build instructions.
 - Add a RSS Feed link.
 - Add a Sitemap link. 
+- Add Fetlife social media link and update social media links layout.
 ### Changed 
 - Update header to use dynamic site title.
+- Update social media links styling and improve layout consistency.
 
 ## [1.3.0] - 2026-12-23
 ### Added
