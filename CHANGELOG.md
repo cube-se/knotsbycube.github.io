@@ -9,6 +9,7 @@
 ### Changed 
 - Update header to use dynamic site title.
 - Update social media links styling and improve layout consistency.
+- Update social media links to use SVG icons  better scalability
 
 ## [1.3.0] - 2026-12-23
 ### Added
