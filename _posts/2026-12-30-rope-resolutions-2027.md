@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: "Rope Resolutions 2027"
 subtitle: Looking back on a year of change and setting intentions for a more creative, connected practice.
 summary: After reflecting on lessons and personal changes from 2026, the author sets 2027 intentions for creative performance, steady practice, communication, community, and balance.

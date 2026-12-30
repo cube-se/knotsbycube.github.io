@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: "The Rigger I Want to Become"
 subtitle: "More than anything, I want to continue growing as a rigger."
 summary: A new year always brings a certain feeling of possibility. A chance to look forward, leave some things behind and think about where the journey might take us next. When it comes to Shibari, I don't think about the new year in terms of how many patterns I want to learn or how many techniques I want to master. Of course, there are always things I'd like to improve, and plenty of ideas I'd love to explore. But more than anything, I want to continue growing as a rigger.

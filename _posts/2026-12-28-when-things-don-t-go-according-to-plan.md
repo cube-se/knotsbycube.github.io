@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: "When Things Don't Go According to Plan"
 subtitle: Letting go of choreography, adapting in the moment, and following your partner's cues.
 summary: When a planned tie or transition does not work, responding to your partner and adapting together can lead to a more meaningful scene than sticking to choreography.

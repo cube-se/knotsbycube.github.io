@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: "Travelling for Rope: Finding Community Beyond Home"
 subtitle: Exploring new rope communities with curiosity, care, and an open mind.
 summary: A personal guide to choosing rope events, preparing for the trip, meeting people as a newcomer, and learning from communities beyond home while respecting your own pace.

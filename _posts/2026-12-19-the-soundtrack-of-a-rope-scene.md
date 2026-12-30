@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: The Soundtrack of a Rope Scene
 subtitle: Choosing music that shapes the mood, rhythm, and energy of a shared scene.
 summary: Music can guide the atmosphere and movement of a rope scene, with personal choices such as EBM, gothic music, or techno helping create a shared mood.

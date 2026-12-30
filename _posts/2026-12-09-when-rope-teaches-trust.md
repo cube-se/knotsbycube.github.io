@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: 'Beyond the Knots: When Rope Teaches Trust'
 subtitle: How presence, communication, and vulnerability turn rope into connection.
 summary: Rope can create a space for trust and intimacy when both people communicate openly, stay attentive, and treat vulnerability with care.

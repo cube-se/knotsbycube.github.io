@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: "Where Is My Rope Partner?"
 subtitle: Finding a trusted rope connection through community, patience, and honest communication.
 summary: Rope jams and community gatherings can help you find compatible practice partners; let trust grow through conversation without treating romance as the goal.

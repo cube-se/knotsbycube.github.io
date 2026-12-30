@@ -1,5 +1,6 @@
 ---
 layout: post
+comments: true
 title: 'The Quiet Practice: Becoming a Better Rigger'
 subtitle: Building muscle memory through solo knot practice with rope and bamboo.
 summary: Practising fundamental knots on your own, using your body or bamboo, builds muscle memory and leaves more attention for your partner during a scene.
