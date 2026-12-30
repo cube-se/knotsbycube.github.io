@@ -1,6 +1,8 @@
 ---
 layout: post
 title: The Value of Reflection
+subtitle: How looking back on each session can deepen learning and sharpen your choices as a rigger.
+summary: Reflection helps riggers learn from what worked, consider alternatives without self-criticism, and make more thoughtful choices in future scenes.
 categories:
   - reflections
   - practice

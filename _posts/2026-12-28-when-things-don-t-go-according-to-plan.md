@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "When Things Don't Go According to Plan"
+subtitle: Letting go of choreography, adapting in the moment, and following your partner's cues.
+summary: When a planned tie or transition does not work, responding to your partner and adapting together can lead to a more meaningful scene than sticking to choreography.
 categories:
   - reflections
   - practice
@@ -15,9 +17,6 @@ tags:
   - trust
   - connection
 ---
-<p class="lead my-3">
-A rope scene rarely follows the plan in your head. Learning to adapt, listen to your partner, and welcome the unexpected can lead to a deeper connection than any perfectly rehearsed pattern.
-</p>
 
 ##### The perfect plan
 One of the things I genuinely enjoy about shibari is the excitement of preparing a scene. Long before the ropes come out, I often find myself already playing the entire experience in my head. An idea starts to take shape, and suddenly I'm imagining how everything could unfold. The positions, the transitions between ties, the moments of tension, the changes in atmosphere, and how one movement might naturally lead into another. 

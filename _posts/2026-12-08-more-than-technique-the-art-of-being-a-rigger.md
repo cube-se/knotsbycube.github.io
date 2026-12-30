@@ -1,6 +1,8 @@
 ---
 layout: post
 title: 'What Makes a Good Rigger?'
+subtitle: Listening with care before, during, and after every rope scene.
+summary: Good rigging depends on listening throughout the experience, noticing changes in a partner, and adapting the plan to support their comfort and connection.
 categories:
   - reflections
   - shibari

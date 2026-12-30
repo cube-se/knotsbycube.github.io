@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "All I Want for Christmas Is Rope"
+subtitle: A rigger's wishlist of useful gear, new learning, and a thoughtfully shared scene.
+summary: A holiday wishlist for rope, bamboo, carabiners, books, and workshops, with the most meaningful gift being a mutually planned and consensual evening together.
 categories:
   - shibari
   - practice
