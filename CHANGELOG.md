@@ -6,6 +6,7 @@
 - Add a RSS Feed link.
 - Add a Sitemap link. 
 - Add Fetlife social media link and update social media links layout.
+- Add Disqus to post's pages to support comments on posts. 
 ### Changed 
 - Update header to use dynamic site title.
 - Update social media links styling and improve layout consistency.

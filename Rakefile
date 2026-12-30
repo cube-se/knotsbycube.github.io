@@ -27,6 +27,8 @@ def create_post(title, draft: false)
     ---
     layout: post
     title: #{title.to_json}
+    subtitle:
+    summary:
     categories:
       - example
     tags:
@@ -34,6 +36,7 @@ def create_post(title, draft: false)
     ---
 
     You’ll find this #{draft ? "draft" : "post"} in the `#{draft ? "_drafts" : "_posts"}` directory.
+    Use this prompt to set values in the head: From context of the file set a good subtitle: and also a summary: - then update categories and tags with relevant items.
   MARKDOWN
 
   File.write(path, content)
