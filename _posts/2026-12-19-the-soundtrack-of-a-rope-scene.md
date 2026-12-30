@@ -20,12 +20,12 @@ I'm a person who is deeply into music. It influences a lot of my life, and I rar
 
 When it comes to shibari, music is just as important, if not even more so. Having the right soundtrack during a rope scene makes a huge difference to me. It helps establish the atmosphere, sets the emotional tone, and influences the tempo and movement of the scene. The rhythm can guide how I move, how I tie, and how the scene evolves. Sometimes the music becomes almost another participant in the room, connecting the movements, emotions, and energy between me and the person in ropes.
 
-##### Setting the Scene, Setting the Mood
+#### Setting the Scene, Setting the Mood
 Setting the mood starts with choosing music that gives you the right energy. I'd always recommend picking something that empowers you, something that makes you feel confident, present, and connected to the moment. Music is deeply personal, and what works for me might not work for someone else. 
 
 It could be dark techno, heavy EBM, Gothic rock, or something entirely different. The important thing is that it resonates with you and the person you're tying. Music can help you step into a particular mindset, build anticipation, and create a shared atmosphere. Don't underestimate its power: the right track can change the entire feeling of a room and turn a rope session into something much more immersive.
 
-##### Goth, EBM
+#### Goth, EBM
 For me, EBM and Gothic music are more than just background music during a rope scene; they are part of the atmosphere and the experience itself. The dark, heavy beats, haunting melodies, and sometimes provocative lyrics create a certain mood that resonates with both me as a rigger and the person in the ropes. 
 
 There is something about the raw energy of EBM and the dark romanticism of Gothic music that complements the vulnerability, intensity, and intimacy of shibari. The music can reflect the emotions we bring into the scene, amplify the tension, and help us find a shared rhythm. Sometimes the lyrics speak to feelings that are difficult to put into words, while the beat becomes almost like a heartbeat guiding the flow of the tie. 
@@ -43,7 +43,7 @@ _If I were putting together a soundtrack, I'd particularly highlight:_
 * Fix8:Sed8, Enigma
 * [Gesaffelstein](https://en.wikipedia.org/wiki/Gesaffelstein){:rel="nofollow" target="_blank"}, Pursuit
 
-##### Techno
+#### Techno
 
 There is something special about the darkness and raw energy of techno, particularly the sound that has emerged from Berlin's underground techno scene. I love the driving, relentless beats, deep basslines, industrial textures, and sometimes almost dystopian soundscapes. 
 

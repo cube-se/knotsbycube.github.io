@@ -33,7 +33,9 @@
               {{ content }}
             </section>
             <footer>
+              {% if page.comments %}
               <div id="disqus_thread"></div>
+              {% endif %}
             </footer>
           </article>
         </div>
@@ -45,8 +47,9 @@
     {% include footer.html %}
   </div>
   </main>
+  <script id="dsq-count-scr" src="//knotsbycube-com.disqus.com/count.js" async></script>
+
 </body>
-<script id="dsq-count-scr" src="//knotsbycube-com.disqus.com/count.js" async></script>
 
 </html>
 

@@ -20,7 +20,7 @@ tags:
 
 Every December, people start making lists for Santa. Mine is probably less surprising than most: a few things for practising rope, a few things for learning, and maybe one very special evening with someone who actually wants to be tied up.
 
-##### A rigger's Christmas wishlist
+#### A rigger's Christmas wishlist
 
 - **New ropes.** There is always room for another well-made rope in the collection. Different lengths and textures each have their place, and opening a fresh bundle feels a little like being handed a new idea.
 - **Bamboo.** A sturdy piece of bamboo makes a lovely practice partner when a person isn't around. It is also a fun way to explore shapes and adapt patterns to a different form.
