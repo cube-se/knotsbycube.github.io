@@ -1,13 +1,14 @@
 <!-- Social media links -->
 <h6 class="text-uppercase border-bottom pb-3">Social media links</h6>
-<div class="d-flex justify-content-start align-items-center gap-4">
+<div class="d-flex justify-content-start align-items-center gap-2">
   {% for social in site.social_links %}
   <a class="d-flex align-items-center text-decoration-none" href="{{ social.url | escape }}" target="_blank"
     rel="nofollow noopener noreferrer">
     {% if social.svg %}
     <span class="d-inline-block text-body" role="img" aria-label="{{ social.name | escape }}"
-      style="width: 3rem; height: 3rem; background-color: currentColor; -webkit-mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat; mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat;"></span>
+      style="width: 48px; height: 48px; background-color: currentColor; -webkit-mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat; mask: url('{{ social.svg | relative_url | escape }}') center / contain no-repeat;"></span>
     {% else %}
+    <!--Its better to use the svg option. right now the i will not always be the same size -->
     <i class="{{ social.logo }} text-body fs-1" aria-hidden="true"></i>
     {% endif %}
   </a>

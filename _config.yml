@@ -30,7 +30,7 @@ social:
 social_links:
   - name: Instagram
     url: https://instagram.com/knots_by_cube
-    logo: bi bi-instagram
+    svg: /assets/img/instagram.svg
   - name: Fetlife 
     url: https://fetlife.com/cube-se
     svg: /assets/img/fetlife.svg
