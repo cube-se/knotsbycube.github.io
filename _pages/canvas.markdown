@@ -5,7 +5,7 @@ lead: Fragments of moments, preserved through images
 permalink: /canvas
 ---
 
-{% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/assets/photos/'" %}
+{% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/assets/photos/'" | sort: 'date' | reverse %}
 <div class="row g-4">
   {% if photo_files.size > 0 %}
   {% for file in photo_files %}
