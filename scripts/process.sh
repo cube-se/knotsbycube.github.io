@@ -3,6 +3,10 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
+if [[ -d assets/photos ]]; then
+  find assets/photos -maxdepth 1 -type f -delete
+fi
+
 mkdir -p assets/photos
 
 watermark="assets/watermark/watermark-d.png"
