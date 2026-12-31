@@ -1,0 +1,10 @@
+{% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/assets/photos/'" %}
+{% assign random_photo = photo_files | sample %}
+{% if random_photo %}
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Fragment of a moment</h6>
+<div class="card">
+  <img src="{{ random_photo.path | relative_url }}" class="card-img-top" alt="Rope photo">
+</div>
+<a href="/canvas" class="card-link pt-2">See all photos</a>
+{% endif %}
