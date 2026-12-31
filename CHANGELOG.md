@@ -7,6 +7,7 @@
 - Add a Sitemap link. 
 - Add Fetlife social media link and update social media links layout.
 - Add Disqus to post's pages to support comments on posts. 
+- Added photos from sessions and created a script to publish the photos.
 ### Changed 
 - Update header to use dynamic site title.
 - Update social media links styling and improve layout consistency.
