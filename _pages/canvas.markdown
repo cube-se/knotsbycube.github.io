@@ -5,6 +5,16 @@ lead: Fragments of moments, preserved through images
 permalink: /canvas
 ---
 
-<div class="d-flex justify-content-center border p-4">
-  <p class="mb-0">I’m still working on a technical solution for sharing photos from rope sessions. This page will be updated when it’s ready. In the meantime, check out my <a href="https://instagram.com/knots_by_cube" target="_blank" rel="noopener noreferrer">Instagram</a> for photos.</p>
+{% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/assets/photos/'" %}
+<div class="row g-4">
+  {% if photo_files.size > 0 %}
+  {% for file in photo_files %}
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      {% assign filename = file.path | split: "/" | last %}
+      <img src="{{ file.path | relative_url }}" class="card-img-top" alt="...">
+    </div>
+  </div>
+  {% endfor %}
+{% endif %}
 </div>
