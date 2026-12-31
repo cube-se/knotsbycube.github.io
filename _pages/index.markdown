@@ -6,6 +6,26 @@ lead: >-
 permalink: /
 last_modified_at: 2026-12-10
 ---
+<!-- carousel -->
+<!-- <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" style="height: 30rem;">
+    </div>
+    <div class="carousel-item" style="height: 30rem;">
+    </div>
+    <div class="carousel-item" style="height: 30rem;">
+    </div>
+  </div>
+  <button class="carousel-control-prev text-secondary" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next text-secondary" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> -->
+<!-- Content -->
 <div>
   <h5 class="border-bottom py-2">Welcome to my world of ropes</h5>
   <p>Hello, and welcome to my personal journey into Shibari (縛り) and Kinbaku (緊縛), and the wider world of rope: the human body in rope and the effects rope can have on us.</p>
