@@ -3,6 +3,7 @@ layout: cover
 title: Canvas
 lead: Fragments of moments, preserved through images
 permalink: /canvas
+category: Links
 ---
 
 {% assign photo_files = site.static_files | where_exp: "file", "file.path contains '/assets/photos/'" | sort: 'date' | reverse %}
