@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
+{% include head.html %}
+
+<body class="">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <div class="container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      <div class="row my-2>">
+        <div class="col-12">
+          <article>
+            <section id="content" class="row">
+              <div class="col-12 mb-4">
+                <h6 class="text-uppercase border-bottom pb-3">Featured Post</h6>
+                <div id="carouselExampleAutoplaying" class="carousel slide text-body-emphasis bg-body-secondary"
+                  data-bs-ride="carousel">
+                  <div class="carousel-inner p-3">
+                    {% for post in site.posts %}
+                    <div class="carousel-item{% if forloop.first %} active{% endif %}" style="height: 18rem;">
+                      <div class="h-100 d-flex flex-column justify-content-center align-items-center text-center">
+                        <h1 class="fs-2">{{ post.title }}</h1>
+                        <p class="lead my-3">{{ post.summary }}</p>
+                        <p class="lead mb-0"><a href="{{ post.url | relative_url }}"
+                            class="text-body-emphasis fw-bold">Continue reading...</a></p>
+                      </div>
+                    </div>
+                    {% endfor %}
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12 col-lg-8">
+                {{ content }}
+              </div>
+              <div class="col-md-12 col-lg-4">
+                {% include helper_social_media_links.html %}
+                <div class="py-2"></div>
+                {% include helper_random_image.html %}
+                <div class="py-2"></div>
+                {% include helper_latest_posts.html %}
+              </div>
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    {% include footer.html %}
+  </div>
+
+</html>
+
+{% include script.html %}

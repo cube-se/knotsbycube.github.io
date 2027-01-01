@@ -1,32 +1,14 @@
 ---
-layout: cover
+layout: index
 title: Shibari, Kinbaku & Rope Exploration
 lead: >-
   A personal account of my journey into rope, shaped by what I learn, experience, and reflect on along the way. These pages share my thoughts on Shibari, connection, and the meaning rope can hold for me.
 permalink: /
 last_modified_at: 2026-12-10
 ---
-<!-- carousel -->
-<!-- <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-  <div class="carousel-inner">
-    <div class="carousel-item active" style="height: 30rem;">
-    </div>
-    <div class="carousel-item" style="height: 30rem;">
-    </div>
-    <div class="carousel-item" style="height: 30rem;">
-    </div>
-  </div>
-  <button class="carousel-control-prev text-secondary" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next text-secondary" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div> -->
-<!-- Content -->
 <div>
+  <h1 class="display-4 fw-bolder">{{ page.title }}</h1>
+  <p class="fs-3 lead my-3">{{ page.lead }}</p>
   <h5 class="border-bottom py-2">Welcome to my world of ropes</h5>
   <p>Hello, and welcome to my personal journey into Shibari (縛り) and Kinbaku (緊縛), and the wider world of rope: the human body in rope and the effects rope can have on us.</p>
   <p>I'm by no means an expert. What I share here reflects my thoughts, experiences, and perspective. These are personal insights from my ongoing journey of exploration, learning, and discovery, not facts, instructions, or universal truths. Take what resonates with you, question what doesn't, and see everything I share as one person's perspective.</p>
