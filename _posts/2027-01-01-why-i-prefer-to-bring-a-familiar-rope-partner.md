@@ -33,6 +33,8 @@ Attending a rope party with someone you already know changes the whole experienc
 
 I enjoy the idea of being able to experiment, learn and develop together, while also supporting each other along the way. And importantly, having a regular rope partner doesn't mean that every visit has to involve tying. Sometimes it's just as rewarding to attend, socialise, watch others, have conversations and enjoy the atmosphere. Knowing that there's someone there with whom I already share a connection takes away some of the pressure and leaves more room to simply enjoy the evening.
 
+A rope party can also give me the chance to enjoy a little exhibitionism. **I like being watched**, and there's something exciting about sharing a rope scene with an audience. To make that experience work well, though, I want to be tied with someone I know and trust. Creating a scene for others to watch takes connection and communication between the people in the ropes, so we can both feel comfortable and enjoy being seen.
+
 #### Communication Beyond the Rope
 For me, being a regular rope partner isn't just about what happens when the ropes come out. Communication before and after an event is just as important as the tying itself. Before heading out, I think it's valuable to talk about what we both want from the evening, what we're comfortable with and what expectations we have. Are we planning to spend most of the evening tying together, or are we open to connecting and exploring with other people? Neither approach is inherently better, but being on the same page helps avoid misunderstandings and uncomfortable situations. 
 
