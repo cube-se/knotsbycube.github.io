@@ -22,7 +22,11 @@
               {% contentblock header %}
             </header>
             <section id="content">
+              {% if page_content %}
               {% include helper_page_content.html %}
+              {% else %}
+              {% contentblock main | markdownify %}
+              {% endif %}
             </section>
             <footer>
             </footer>

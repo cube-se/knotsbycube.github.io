@@ -18,16 +18,16 @@
             <section id="content" class="row">
               <div class="col-12 mb-4">
                 <h6 class="text-uppercase border-bottom pb-3">Featured Post</h6>
-                <div id="carouselExampleAutoplaying" class="carousel rounded slide text-body-emphasis bg-body-secondary"
-                  data-bs-ride="carousel">
+                <div id="carouselExampleAutoplaying"
+                  class="carousel rounded slide text-body-emphasis bg-body-secondary h-100" data-bs-ride="carousel">
                   <div class="carousel-inner p-3">
                     {% for post in site.posts %}
                     <div class="carousel-item{% if forloop.first %} active{% endif %}" style="height: 18rem;">
                       <div class="h-100 d-flex flex-column justify-content-center align-items-center text-center">
-                        <h1 class="fs-2">{{ post.title }}</h1>
-                        <p class="lead my-3">{{ post.summary }}</p>
-                        <p class="lead mb-0"><a href="{{ post.url | relative_url }}"
-                            class="text-body-emphasis fw-bold">Continue reading...</a></p>
+                        <h1 class="fs-3">{{ post.title }}</h1>
+                        <p class="lead my-4">{{ post.summary }}</p>
+                        <p class="lead mb-0"><a href="{{ post.url | relative_url }}" class="fw-bold">Continue
+                            reading...</a></p>
                       </div>
                     </div>
                     {% endfor %}
@@ -42,11 +42,10 @@
                     <div
                       class="row g-0 text-body-emphasis bg-body-secondary rounded overflow-hidden flex-md-row shadow-sm h-md-250 position-relative">
                       <div class="col p-4 d-flex flex-column position-static"> <strong
-                          class="d-inline-block mb-2 text-primary-emphasis">Shopping</strong>
-                        <h3 class="mb-0">Shops directory</h3>
-                        <p class="card-text mb-auto">A handpicked directory of shops offering rope and other gear for
-                          your practice.</p> <a href="/shopping/directory"
-                          class="icon-link gap-1 icon-link-hover stretched-link">
+                          class="d-inline-block mb-2 text-success-emphasis">Events</strong>
+                        <h3 class="mb-0">Events this month</h3>
+                        <p class="mb-auto">Handpicked events calendar with upcoming activities and workshops.</p> <a
+                          href="/events/calendar" class="icon-link gap-1 icon-link-hover stretched-link">
                           Continue reading
                           <svg class="bi" aria-hidden="true">
                             <use xlink:href="#chevron-right"></use>
@@ -59,9 +58,25 @@
                       class="row g-0 text-body-emphasis bg-body-secondary rounded overflow-hidden flex-md-row shadow-sm h-md-250 position-relative">
                       <div class="col p-4 d-flex flex-column position-static"> <strong
                           class="d-inline-block mb-2 text-success-emphasis">Events</strong>
-                        <h3 class="mb-0">Events this month</h3>
-                        <p class="mb-auto">Handpicked events calendar with upcoming activities and workshops.</p> <a
-                          href="/events/calendar" class="icon-link gap-1 icon-link-hover stretched-link">
+                        <h3 class="mb-0">Events calendar</h3>
+                        <p class="mb-auto">Check out the events happening in our community.</p> <a
+                          href="/events/directory" class="icon-link gap-1 icon-link-hover stretched-link">
+                          Continue reading
+                          <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                          </svg> </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div
+                      class="row g-0 text-body-emphasis bg-body-secondary rounded overflow-hidden flex-md-row shadow-sm h-md-250 position-relative">
+                      <div class="col p-4 d-flex flex-column position-static"> <strong
+                          class="d-inline-block mb-2 text-primary-emphasis">Shopping</strong>
+                        <h3 class="mb-0">Shops directory</h3>
+                        <p class="card-text mb-auto">A handpicked directory of shops offering rope and other gear for
+                          your practice.</p> <a href="/shopping/directory"
+                          class="icon-link gap-1 icon-link-hover stretched-link">
                           Continue reading
                           <svg class="bi" aria-hidden="true">
                             <use xlink:href="#chevron-right"></use>
@@ -88,10 +103,26 @@
                     <div
                       class="row g-0 text-body-emphasis bg-body-secondary rounded overflow-hidden flex-md-row shadow-sm h-md-250 position-relative">
                       <div class="col p-4 d-flex flex-column position-static"> <strong
-                          class="d-inline-block mb-2 text-success-emphasis">Events</strong>
-                        <h3 class="mb-0">Events calendar</h3>
-                        <p class="mb-auto">Check out the events happening in our community.</p> <a
-                          href="/events/directory" class="icon-link gap-1 icon-link-hover stretched-link">
+                          class="d-inline-block mb-2 text-warning-emphasis">Writing</strong>
+                        <h3 class="mb-0">Writings</h3>
+                        <p class="mb-auto">I write about various topics and share my thoughts with the world.</p>
+                        <a href="/writings/" class="icon-link gap-1 icon-link-hover stretched-link">
+                          Continue reading
+                          <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                          </svg> </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div
+                      class="row g-0 text-body-emphasis bg-body-secondary rounded overflow-hidden flex-md-row shadow-sm h-md-250 position-relative">
+                      <div class="col p-4 d-flex flex-column position-static"> <strong
+                          class="d-inline-block mb-2 text-warning-emphasis">Thoughts</strong>
+                        <h3 class="mb-0">Thoughts</h3>
+                        <p class="mb-auto">Exploring a range of subjects from learning and practice to safety and
+                          reflection.</p>
+                        <a href="/thoughts_and_practices/" class="icon-link gap-1 icon-link-hover stretched-link">
                           Continue reading
                           <svg class="bi" aria-hidden="true">
                             <use xlink:href="#chevron-right"></use>
