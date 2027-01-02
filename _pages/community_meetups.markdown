@@ -2,6 +2,7 @@
 layout: page
 title: Meetups
 subtitle: Find your community
+summary: Explore peer rope and rope jams as ways to practise Shibari, share knowledge, and connect with others. Learn what to expect, how peer learning differs from a workshop, and how to help keep community practice respectful and safe.
 category: Community
 permalink: /community/meetups
 last_modified_at: 2026-12-10

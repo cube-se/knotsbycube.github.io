@@ -2,6 +2,7 @@
 layout: page
 title: Bookmarks
 subtitle: Resources online
+summary: A handpicked collection of online community resources, gathered to help you discover useful places, people, and information across the rope community.
 category: Community
 permalink: /community/bookmarks
 last_modified_at: 2027-01-02

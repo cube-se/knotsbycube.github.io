@@ -1,0 +1,11 @@
+{% assign eligible_pages = site.pages | where_exp: "page", "page.category == 'Community' or page.category == 'Thoughts
+and practices'" %}
+{% assign random_page = eligible_pages | sample %}
+{% if random_page %}
+<div class="">
+  <a href="{{ random_page.url | relative_url }}">{{ random_page.title }}</a>
+  {% if random_page.summary %}
+  <p class="pt-1">{{ random_page.summary }}</p>
+  {% endif %}
+</div>
+{% endif %}
