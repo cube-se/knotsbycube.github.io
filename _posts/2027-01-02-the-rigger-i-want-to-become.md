@@ -2,12 +2,13 @@
 layout: post
 comments: true
 title: "The Rigger I Want to Become"
-subtitle: "More than anything, I want to continue growing as a rigger."
-summary: A new year always brings a certain feeling of possibility. A chance to look forward, leave some things behind and think about where the journey might take us next. When it comes to Shibari, I don't think about the new year in terms of how many patterns I want to learn or how many techniques I want to master. Of course, there are always things I'd like to improve, and plenty of ideas I'd love to explore. But more than anything, I want to continue growing as a rigger.
+subtitle: "Growing through curiosity, care, connection, and the joy of tying."
+summary: "A reflection on becoming a more thoughtful Shibari rigger by staying curious, learning with others, exploring beyond familiar patterns, and putting communication, safety, and the person in the ropes at the heart of every tie."
 categories:
   - reflections
   - practice
   - shibari
+  - personal growth
 tags:
   - rigging
   - learning
@@ -15,8 +16,11 @@ tags:
   - safety
   - communication
   - creativity
+  - rope community
+  - anatomy
+  - body mechanics
+  - boundaries
 ---
-
 
 ##### A new year, a new beginning
 A new year is a perfect opportunity to reflect on what you want to carry forward and what you might be better off leaving behind. It's a chance to make room for the things, experiences and people that help you grow, while letting go of the things that no longer serve you. And yes, that can include people and relationships. Sometimes our paths change, our energy shifts, or we simply realise that we're no longer moving in the same direction. If a relationship consistently takes more than it gives, or if someone never seems to have time or energy for you, perhaps it's time to reconsider how much space they should have in your life. 
