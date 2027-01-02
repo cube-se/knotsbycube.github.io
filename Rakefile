@@ -27,6 +27,7 @@ def create_post(title, draft: false)
     ---
     layout: post
     title: #{title.to_json}
+    comments: true
     subtitle:
     summary:
     categories:
@@ -36,7 +37,7 @@ def create_post(title, draft: false)
     ---
 
     You’ll find this #{draft ? "draft" : "post"} in the `#{draft ? "_drafts" : "_posts"}` directory.
-    Use this prompt to set values in the head: From context of the file set a good subtitle: and also a summary: - then update categories and tags with relevant items.
+    Use this prompt to set values in the head: From context of this file set a good subtitle: and also a summary: - then update categories and tags with relevant items. Also run the stored command: "Create an Instagram image for my latest blog post." and email me the image.
   MARKDOWN
 
   File.write(path, content)
